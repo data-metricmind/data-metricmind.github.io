@@ -13,12 +13,12 @@ SITE = 'https://metricmind.fr'
 TRACKING = R('head_tracking.html')
 LOGO = R('nav_logo.html')
 
-JSONLD = '<script type="application/ld+json">\n{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://metricmind.fr/#org", "name": "Metricmind", "url": "https://metricmind.fr/", "logo": "https://metricmind.fr/icon-512.png", "email": "contact@metricmind.fr", "description": "Metricmind aide les PME à mesurer correctement leurs conversions : scan Trackmap gratuit, audit mesure & conversions, formation GA4 et Looker Studio, accompagnement data.", "areaServed": {"@type": "Country", "name": "France"}, "address": {"@type": "PostalAddress", "addressLocality": "Bois-Colombes", "postalCode": "92270", "addressCountry": "FR"}, "founder": {"@id": "https://metricmind.fr/a-propos#malick"}, "knowsAbout": ["Google Analytics 4", "Google Tag Manager", "Tracking server-side", "Addingwell", "Shopify", "Consent Mode v2", "Mesure des conversions", "Looker Studio", "Adobe Analytics", "Piano Analytics", "BigQuery", "CRO"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Offres Metricmind pour les PME", "itemListElement": [{"@type": "Offer", "name": "Scan Trackmap", "price": "0", "priceCurrency": "EUR", "url": "https://metricmind.fr/trackmap", "itemOffered": {"@type": "Service", "name": "Scan Trackmap", "description": "Cartographie des outils de mesure et de publicité d\'un site, avant et après le bandeau cookies, restituée en 30 minutes."}}, {"@type": "Offer", "name": "Audit mesure & conversions", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Audit mesure & conversions", "description": "Vérification de la mesure du clic publicitaire jusqu\'au lead ou à la vente, localisation des conversions perdues et pilotage des corrections."}}, {"@type": "Offer", "name": "Formation & autonomie", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Formation GA4, Looker Studio et GTM", "description": "Formation des équipes marketing sur leurs propres données pour être autonomes sur leurs rapports."}}, {"@type": "Offer", "name": "Accompagnement continu", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Référent data à temps partagé"}}]}}\n</script>\n'
+JSONLD = '<script type="application/ld+json">\n{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://metricmind.fr/#org", "name": "Metricmind", "url": "https://metricmind.fr/", "logo": "https://metricmind.fr/icon-512.png", "email": "contact@metricmind.fr", "description": "Metricmind aide les PME à mesurer correctement leurs conversions : scan Trackmap gratuit, audit mesure & conversions, formation GA4 et Looker Studio, accompagnement data.", "areaServed": {"@type": "Country", "name": "France"}, "address": {"@type": "PostalAddress", "addressLocality": "Bois-Colombes", "postalCode": "92270", "addressCountry": "FR"}, "founder": {"@id": "https://metricmind.fr/a-propos#malick"}, "knowsAbout": ["Google Analytics 4", "Google Tag Manager", "Tracking server-side", "Addingwell", "Shopify", "Consent Mode v2", "Mesure des conversions", "Looker Studio", "Adobe Analytics", "Piano Analytics", "BigQuery", "CRO", "CRO", "A/B testing", "Automatisation marketing", "Claude"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Offres Metricmind pour les PME", "itemListElement": [{"@type": "Offer", "name": "Scan Trackmap", "price": "0", "priceCurrency": "EUR", "url": "https://metricmind.fr/trackmap", "itemOffered": {"@type": "Service", "name": "Scan Trackmap", "description": "Cartographie des outils de mesure et de publicité d\'un site, avant et après le bandeau cookies, restituée en 30 minutes."}}, {"@type": "Offer", "name": "Audit mesure & conversions", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Audit mesure & conversions", "description": "Vérification de la mesure du clic publicitaire jusqu\'au lead ou à la vente, localisation des conversions perdues et pilotage des corrections."}}, {"@type": "Offer", "name": "Optimisation CRO", "url": "https://metricmind.fr/offres#cro", "itemOffered": {"@type": "Service", "name": "Optimisation CRO", "description": "Analyse du parcours (Clarity, GA4), backlog de tests priorisé et pilotage des itérations et tests A/B."}}, {"@type": "Offer", "name": "Formation & autonomie", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Formation GA4, Looker Studio et GTM", "description": "Formation des équipes marketing sur leurs propres données pour être autonomes sur leurs rapports."}}, {"@type": "Offer", "name": "Accompagnement continu", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Référent data à temps partagé"}}, {"@type": "Offer", "name": "IA & automatisation", "url": "https://metricmind.fr/ia", "itemOffered": {"@type": "Service", "name": "IA et automatisation marketing", "description": "Reporting automatique, assistant connecté à GA4 en lecture seule, automatisations marketing et agents data sur BigQuery, construits sur une mesure fiable."}}]}}\n</script>\n'
 PERSON_LD = '<script type="application/ld+json">\n{"@context": "https://schema.org", "@type": "Person", "@id": "https://metricmind.fr/a-propos#malick", "name": "Malick Ba", "jobTitle": "Consultant senior Data & Performance", "worksFor": {"@id": "https://metricmind.fr/#org"}, "url": "https://metricmind.fr/a-propos", "sameAs": ["https://www.linkedin.com/in/malick-ba-a3a88337/"], "knowsAbout": ["Google Analytics 4", "Adobe Analytics", "Piano Analytics", "Shopify", "Addingwell", "Google Tag Manager", "Tracking server-side", "BigQuery", "dbt", "Optimizely", "Microsoft Clarity", "Commanders Act"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certification Google Analytics"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certification Piano Analytics"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certification Commanders Act"}]}\n</script>\n'
 FAQ_LD = '<script type="application/ld+json">\n{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu\'est-ce qu\'un audit de la mesure des conversions ?", "acceptedAnswer": {"@type": "Answer", "text": "C\'est la vérification, étape par étape, que vos conversions sont correctement mesurées : du clic sur une publicité Google, Meta ou LinkedIn jusqu\'au formulaire, au panier ou au CRM. L\'objectif est de localiser les conversions perdues ou mal attribuées et de dire ce qu\'elles vous coûtent."}}, {"@type": "Question", "name": "Comment savoir si mon site perd des conversions dans la mesure ?", "acceptedAnswer": {"@type": "Answer", "text": "Les signes habituels : des écarts entre GA4, vos plateformes publicitaires et votre CRM, une baisse des données depuis l\'installation du bandeau cookies, ou des campagnes dont personne ne sait dire lesquelles rapportent. Le scan Trackmap gratuit permet de le vérifier rapidement."}}, {"@type": "Question", "name": "Faut-il me donner des accès à mes outils ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas pour le scan Trackmap, qui analyse ce que votre site envoie publiquement. Pour l\'audit complet, un accès en lecture à GA4, Google Tag Manager et vos plateformes publicitaires est nécessaire."}}, {"@type": "Question", "name": "Travaillez-vous avec notre agence ou notre intégrateur ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Je fournis un plan de corrections priorisé, avec qui fait quoi, et je pilote les corrections avec votre agence, votre intégrateur ou votre équipe interne, puis je vérifie que tout fonctionne."}}, {"@type": "Question", "name": "Sur quels outils portent les formations ?", "acceptedAnswer": {"@type": "Answer", "text": "Principalement Google Analytics 4, Looker Studio et Google Tag Manager, sur vos propres comptes et vos propres données. J\'interviens aussi sur Adobe Analytics et Piano Analytics."}}, {"@type": "Question", "name": "Combien coûte l\'audit ?", "acceptedAnswer": {"@type": "Answer", "text": "L\'audit est vendu à prix fixe, annoncé avant de commencer. Il dépend de la taille du site et du nombre d\'outils ; le scan Trackmap gratuit permet d\'en cadrer le périmètre."}}]}\n</script>\n'
 FAQ_HTML = '<section id="faq" aria-labelledby="faq-title">\n  <span class="label">Questions fréquentes</span>\n  <h2 id="faq-title">Avant de se lancer</h2>\n  <div class="faq">\n    <details><summary>Qu\'est-ce qu\'un audit de la mesure des conversions ?</summary><p>C\'est la vérification, étape par étape, que vos conversions sont correctement mesurées : du clic sur une publicité Google, Meta ou LinkedIn jusqu\'au formulaire, au panier ou au CRM. L\'objectif est de localiser les conversions perdues ou mal attribuées et de dire ce qu\'elles vous coûtent.</p></details>\n    <details><summary>Comment savoir si mon site perd des conversions dans la mesure ?</summary><p>Les signes habituels : des écarts entre GA4, vos plateformes publicitaires et votre CRM, une baisse des données depuis l\'installation du bandeau cookies, ou des campagnes dont personne ne sait dire lesquelles rapportent. Le scan Trackmap gratuit permet de le vérifier rapidement.</p></details>\n    <details><summary>Faut-il me donner des accès à mes outils ?</summary><p>Pas pour le scan Trackmap, qui analyse ce que votre site envoie publiquement. Pour l\'audit complet, un accès en lecture à GA4, Google Tag Manager et vos plateformes publicitaires est nécessaire.</p></details>\n    <details><summary>Travaillez-vous avec notre agence ou notre intégrateur ?</summary><p>Oui. Je fournis un plan de corrections priorisé, avec qui fait quoi, et je pilote les corrections avec votre agence, votre intégrateur ou votre équipe interne, puis je vérifie que tout fonctionne.</p></details>\n    <details><summary>Sur quels outils portent les formations ?</summary><p>Principalement Google Analytics 4, Looker Studio et Google Tag Manager, sur vos propres comptes et vos propres données. J\'interviens aussi sur Adobe Analytics et Piano Analytics.</p></details>\n    <details><summary>Combien coûte l\'audit ?</summary><p>L\'audit est vendu à prix fixe, annoncé avant de commencer. Il dépend de la taille du site et du nombre d\'outils ; le scan Trackmap gratuit permet d\'en cadrer le périmètre.</p></details>\n  </div>\n</section>\n'
 
-NAV_ITEMS = [('/offres', 'Offres'), ('/trackmap', 'Trackmap'), ('/cas-clients', 'Cas clients'), ('/a-propos', 'À propos')]
+NAV_ITEMS = [('/offres', 'Offres'), ('/ia', 'IA & automatisation'), ('/trackmap', 'Trackmap'), ('/cas-clients', 'Cas clients'), ('/a-propos', 'À propos')]
 
 
 def head(title, desc, path, extra=''):
@@ -102,12 +102,14 @@ def page(fname, title, desc, path, body, extra_head='', page_style='', float_cta
 # ---------- Sections dérivées ----------
 HOME_OFFRES = '''<section id="offres-home" aria-labelledby="ho-title">
   <span class="label">Comment je peux vous aider</span>
-  <h2 id="ho-title">Trois étapes pour reprendre la main</h2>
-  <div class="home-offres">
+  <h2 id="ho-title">Mesurer, corriger, optimiser</h2>
+  <div class="home-offres home-4">
     <a href="/trackmap" class="ho"><span class="ho-n">01 · Gratuit</span><span class="ho-t">Scan Trackmap</span><span class="ho-d">Ce qui tourne vraiment sur votre site, ce qui fuit, ce qui ne respecte pas le consentement. Restitution en 30 minutes.</span><span class="ho-go">Découvrir Trackmap →</span></a>
     <a href="/offres#audit" class="ho main"><span class="ho-n">02 · Prix fixe</span><span class="ho-t">Audit mesure & conversions</span><span class="ho-d">Du clic publicitaire jusqu'au lead ou à la vente : je localise les conversions perdues et je pilote les corrections.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#formation" class="ho"><span class="ho-n">03</span><span class="ho-t">Formation & autonomie</span><span class="ho-d">Votre équipe marketing apprend à trouver ses réponses dans GA4 et à construire des tableaux de bord utiles.</span><span class="ho-go">Voir l'offre →</span></a>
+    <a href="/offres#cro" class="ho"><span class="ho-n">03</span><span class="ho-t">Optimisation CRO</span><span class="ho-d">Analyse du parcours, backlog de tests priorisé, puis pilotage des itérations pour convertir davantage.</span><span class="ho-go">Voir l'offre →</span></a>
+    <a href="/ia" class="ho"><span class="ho-n">Nouveau</span><span class="ho-t">IA & automatisation</span><span class="ho-d">Reporting automatique, assistant branché sur GA4, automatisations marketing : l'IA posée sur une mesure fiable.</span><span class="ho-go">Voir la page →</span></a>
   </div>
+  <p class="more"><a href="/offres">Toutes les offres, dont la formation et l'accompagnement →</a></p>
 </section>
 '''
 
@@ -116,7 +118,7 @@ cas = S('cas')
 first_case = cas[cas.index('    <div class="cas-card"'):cas.index('    <div class="cas-card"', cas.index('    <div class="cas-card"') + 10)]
 HOME_PROOF = f'''<section id="cas" aria-labelledby="proof-title">
   <span class="label">Résultat</span>
-  <h2 id="proof-title">Des résultats concrets, pas des livrables.</h2>
+  <h2 id="proof-title">Ce que mes missions ont changé</h2>
   <div class="cas-grid">
 {first_case}  </div>
   <p class="more"><a href="/cas-clients">Voir toutes les études de cas →</a></p>
@@ -133,8 +135,10 @@ offres = offres.replace('<span class="label">Offres</span>\n  <h2 id="offres-tit
 OFFRES_NAV = '''<div class="offres-nav" role="navigation" aria-label="Sommaire des offres">
   <a href="#scan"><span>01</span> Scan Trackmap</a>
   <a href="#audit"><span>02</span> Audit mesure & conversions</a>
-  <a href="#formation"><span>03</span> Formation & autonomie</a>
-  <a href="#accompagnement"><span>04</span> Accompagnement continu</a>
+  <a href="#cro"><span>03</span> Optimisation CRO</a>
+  <a href="#formation"><span>04</span> Formation & autonomie</a>
+  <a href="#accompagnement"><span>05</span> Accompagnement continu</a>
+  <a href="/ia"><span>+</span> IA & automatisation</a>
 </div>
 '''
 
@@ -151,8 +155,8 @@ page('offres.html',
      'Offres PME : scan, audit des conversions, formation | Metricmind',
      'Scan Trackmap gratuit, audit mesure & conversions à prix fixe, formation GA4 et Looker Studio, accompagnement continu : les offres Metricmind pour les PME.',
      '/offres',
-     page_head('Offres PME', 'Trois étapes pour reprendre la main sur vos conversions',
-               "Des offres pensées pour les PME qui investissent en acquisition. On commence par un état des lieux gratuit, on corrige ce qui fuit, puis votre équipe apprend à s'en servir seule.") +
+     page_head('Offres PME', 'Mesurer, corriger, optimiser vos conversions',
+               "Des offres pensées pour les PME qui investissent en acquisition. On commence par un état des lieux gratuit, on corrige ce qui fuit, on optimise le parcours, et votre équipe apprend à s'en servir seule.") +
      OFFRES_NAV +
      '\n' + offres + '\n' + S('expertises') + '\n' + FAQ_HTML + '\n' +
      cta_band('Vous ne savez pas par où <em>commencer ?</em>', 'Commencez par le scan gratuit : on saura en 30 minutes ce qui mérite votre attention.', 'offres_cta'),
@@ -160,10 +164,10 @@ page('offres.html',
 
 page('cas-clients.html',
      'Études de cas et témoignages | Metricmind',
-     'Server-side, migration Adobe sur 40 pays, montée en compétences GA4, reporting BigQuery : des résultats concrets, pas des livrables.',
+     'Server-side, migration Adobe sur 40 pays, montée en compétences GA4, reporting BigQuery : quelques missions et ce qu’elles ont changé.',
      '/cas-clients',
-     page_head('Cas clients', 'Des résultats concrets, pas des livrables', 'Quelques missions représentatives, anonymisées, et ce qu’en disent ceux avec qui j’ai travaillé.') +
-     '\n' + cas.replace('<span class="label">Études de cas</span>\n  <h2 id="cas-title">Des résultats concrets, pas des livrables.</h2>\n', '<h2 id="cas-title" class="sr-only">Études de cas</h2>\n') +
+     page_head('Cas clients', 'Quelques missions, et ce qu’elles ont changé', 'Quelques missions représentatives, anonymisées, et ce qu’en disent ceux avec qui j’ai travaillé.') +
+     '\n' + cas.replace('<span class="label">Études de cas</span>\n  <h2 id="cas-title">Ce que mes missions ont changé</h2>\n', '<h2 id="cas-title" class="sr-only">Études de cas</h2>\n') +
      '\n' + S('temoignages') + '\n' +
      cta_band('Une situation <em>similaire ?</em>', 'Parlons-en. 30 minutes suffisent pour savoir si je peux vous aider.', 'cas_cta'))
 
@@ -182,6 +186,19 @@ page('contact.html',
      'Réservez un créneau de 30 minutes ou laissez un message : scan Trackmap, audit mesure & conversions, formation.',
      '/contact',
      re.sub(r'<h2 class="contact-title" id="contact-title">(.*?)</h2>', r'<h1 class="contact-title" id="contact-title">\1</h1>', S('contact'), flags=re.S), float_cta=False)
+
+IA_FAQ = [('Faut-il déjà avoir un GA4 bien configuré ?', "C'est préférable, puisque l'IA lira ces données. Si la mesure n'est pas fiable, on commence par l'audit mesure & conversions."), ('Mes données sont-elles utilisées pour entraîner les modèles ?', "Avec les offres professionnelles des éditeurs, les données ne servent pas à l'entraînement, selon leurs conditions. On choisit les outils et les accès avec vous, et on évite d'envoyer des données personnelles."), ('Combien ça coûte ?', 'Le cadrage et le prototype sont au forfait, annoncé avant de commencer. Les abonnements aux outils (IA, automatisation) restent à votre nom et à votre charge.'), ("Proposez-vous des formations à l'IA ?", "Pas de formation généraliste à l'IA. Je forme en revanche votre équipe à utiliser les automatisations et assistants mis en place, sur vos propres données.")]
+ia_faq_html = '<section id="faq" aria-labelledby="faq-title">\n  <span class="label">Questions fréquentes</span>\n  <h2 id="faq-title">Avant de se lancer</h2>\n  <div class="faq">\n' + ''.join(f'    <details><summary>{q}</summary><p>{a}</p></details>\n' for q,a in IA_FAQ) + '  </div>\n</section>\n'
+IA_LD = '<script type="application/ld+json">\n' + __import__('json').dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in IA_FAQ]}, ensure_ascii=False) + '\n</script>\n'
+page('ia.html',
+     'IA et automatisation pour votre marketing | Metricmind',
+     'Reporting automatique, assistant connecté à GA4, automatisations marketing et agents data : l’IA appliquée à votre marketing, construite sur une mesure fiable.',
+     '/ia',
+     page_head('IA & automatisation', 'L’IA appliquée à votre marketing et à vos données',
+               'Des automatisations et des assistants branchés sur vos outils (GA4, Ads, CRM), construits sur une mesure fiable. On part d’un cas d’usage précis, on le teste sur vos données, et on mesure ce qu’il change.') +
+     '\n' + S('ia') + '\n' + ia_faq_html + '\n' +
+     cta_band('Un cas d’usage en <em>tête ?</em>', 'Parlons-en 30 minutes : je vous dis s’il est faisable, avec quelles données, et ce qu’il peut vous faire gagner.', 'ia_cta'),
+     extra_head=IA_LD)
 
 # ---------- Trackmap : contenu propre, chrome commun ----------
 tm = open(os.path.join(SRC, 'trackmap_body.html'), encoding='utf-8').read()
