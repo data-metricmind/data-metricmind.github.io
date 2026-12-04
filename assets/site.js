@@ -35,8 +35,8 @@
   };
 
   /* Suivi des contacts */
-  var cal=document.getElementById('calendly-link');
-  if(cal)cal.addEventListener('click',function(){dataLayer.push({event:'generate_lead',lead_method:'calendly'});});
+  ['calendly-link','calendly-link-hero'].forEach(function(id){var cal=document.getElementById(id);
+    if(cal)cal.addEventListener('click',function(){dataLayer.push({event:'generate_lead',lead_method:'calendly',cta_location:id});});});
   document.querySelectorAll('[data-contact]').forEach(function(a){
     a.addEventListener('click',function(){dataLayer.push({event:'contact_click',contact_method:a.getAttribute('data-contact')});});
   });
