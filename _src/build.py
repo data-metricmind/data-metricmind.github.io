@@ -112,7 +112,7 @@ HOME_OFFRES = '''<section id="offres-home" aria-labelledby="ho-title">
     <a href="/offres#cro" class="ho"><span class="ho-n">03 · Optimisation CRO</span><span class="ho-t">Convertir plus avec le même trafic</span><span class="ho-d">On repère où vos visiteurs décrochent, on teste, on garde ce qui marche.</span><span class="ho-go">Voir l'offre →</span></a>
     <a href="/ia" class="ho"><span class="ho-n">IA & automatisation</span><span class="ho-t">Devenir AI ready</span><span class="ho-d">Des données fiables, puis des automatisations qui font gagner du temps : reporting qui s'écrit seul, leads envoyés au CRM, alertes.</span><span class="ho-go">Voir la page →</span></a>
   </div>
-  <p class="more"><a href="/offres">Toutes les offres, dont la formation et l'accompagnement →</a></p>
+  <p class="more" style="display:flex;gap:2rem;flex-wrap:wrap"><a href="/offres">Toutes les offres, dont la formation et l'accompagnement →</a><a href="/cas-clients">Études de cas et témoignages →</a></p>
 </section>
 '''
 
@@ -124,7 +124,7 @@ HOME_PROOF = f'''<section id="cas" aria-labelledby="proof-title">
   <h2 id="proof-title">Ce que mes missions ont changé</h2>
   <div class="cas-grid">
 {first_case}  </div>
-  <p class="more"><a href="/cas-clients">Voir toutes les études de cas →</a></p>
+  <p class="more"><a href="/cas-clients">Voir les études de cas et les témoignages →</a></p>
 </section>
 '''
 
@@ -153,7 +153,7 @@ page('index.html',
      'Mesure des conversions pour les PME | Metricmind',
      'Metricmind aide les PME à trouver leurs réservoirs de croissance : ventes que les outils ne voient pas, parcours qui décrochent, tâches à automatiser. Scan gratuit, audit, CRO, IA.',
      '/',
-     S('hero') + '\n' + S('pourqui') + '\n' + S('references') + '\n' + S('problem') + '\n' + HOME_OFFRES + '\n' + HOME_PROOF + '\n' + S('temoignages') + '\n' +
+     S('hero') + '\n' + S('references') + '\n' + S('pourqui') + '\n' + HOME_OFFRES + '\n' +
      cta_band('Où sont vos <em>réservoirs de croissance ?</em>', '30 minutes pour les repérer ensemble, gratuitement et sans engagement. Je vous dis honnêtement si je peux vous aider.', 'home_cta'),
      extra_head=JSONLD)
 

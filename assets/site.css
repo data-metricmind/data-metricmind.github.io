@@ -362,3 +362,8 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 .on-group{flex-basis:100%;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin-top:.6rem}
 .on-group:first-child{margin-top:0}
 @media(max-width:900px){.pq-grid{grid-template-columns:1fr}}
+.hero-actions{margin-bottom:3rem}
+.hero-stats{gap:2.5rem}
+.hstat span{max-width:150px;display:block}
+@media(max-width:900px){.hero-stats{grid-template-columns:repeat(2,1fr)!important;text-align:left!important}}
+@media(min-width:901px){.hero-stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:2.2rem}}
