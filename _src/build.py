@@ -105,12 +105,12 @@ def page(fname, title, desc, path, body, extra_head='', page_style='', float_cta
 # ---------- Sections dérivées ----------
 HOME_OFFRES = '''<section id="offres-home" aria-labelledby="ho-title">
   <span class="label">Comment je peux vous aider</span>
-  <h2 id="ho-title">Mesurer, corriger, optimiser</h2>
+  <h2 id="ho-title">Faire grandir ce que vous avez déjà</h2>
   <div class="home-offres home-4">
-    <a href="/offres#scan" class="ho"><span class="ho-n">01 · Gratuit</span><span class="ho-t">Scan tracking & consentement</span><span class="ho-d">Ce qui tourne vraiment sur votre site, ce qui fuit, ce qui ne respecte pas le consentement. Restitution en 30 minutes.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#audit" class="ho main"><span class="ho-n">02 · Prix fixe</span><span class="ho-t">Audit mesure & conversions</span><span class="ho-d">Du clic publicitaire jusqu'au lead ou à la vente : je localise les conversions perdues et je pilote les corrections.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#cro" class="ho"><span class="ho-n">03</span><span class="ho-t">Optimisation CRO</span><span class="ho-d">Analyse du parcours, backlog de tests priorisé, puis pilotage des itérations pour convertir davantage.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/ia" class="ho"><span class="ho-n">Nouveau</span><span class="ho-t">IA & automatisation</span><span class="ho-d">Reporting automatique, assistant branché sur GA4, automatisations marketing : l'IA posée sur une mesure fiable.</span><span class="ho-go">Voir la page →</span></a>
+    <a href="/offres#scan" class="ho"><span class="ho-n">01 · Scan gratuit</span><span class="ho-t">Faire le point en 30 minutes</span><span class="ho-d">Les outils présents sur votre site, ce qui fuit, ce qui ne respecte pas le consentement.</span><span class="ho-go">Voir l'offre →</span></a>
+    <a href="/offres#audit" class="ho main"><span class="ho-n">02 · Audit mesure & conversions</span><span class="ho-t">Retrouver les ventes que vos outils ne voient pas</span><span class="ho-d">De la publicité jusqu'au CRM, chaque lead et chaque vente vérifiés. Les fuites localisées, puis corrigées avec votre équipe.</span><span class="ho-go">Voir l'offre →</span></a>
+    <a href="/offres#cro" class="ho"><span class="ho-n">03 · Optimisation CRO</span><span class="ho-t">Convertir plus avec le même trafic</span><span class="ho-d">On repère où vos visiteurs décrochent, on teste, on garde ce qui marche.</span><span class="ho-go">Voir l'offre →</span></a>
+    <a href="/ia" class="ho"><span class="ho-n">IA & automatisation</span><span class="ho-t">Devenir AI ready</span><span class="ho-d">Des données fiables, puis des automatisations qui font gagner du temps : reporting qui s'écrit seul, leads envoyés au CRM, alertes.</span><span class="ho-go">Voir la page →</span></a>
   </div>
   <p class="more"><a href="/offres">Toutes les offres, dont la formation et l'accompagnement →</a></p>
 </section>
@@ -151,17 +151,17 @@ OFFRES_NAV = '''<div class="offres-nav" role="navigation" aria-label="Sommaire d
 # ---------- Pages ----------
 page('index.html',
      'Mesure des conversions pour les PME | Metricmind',
-     'Metricmind aide les PME à mesurer correctement leurs conversions : scan gratuit, audit mesure & conversions, formation GA4 et Looker Studio.',
+     'Metricmind aide les PME à trouver leurs réservoirs de croissance : ventes que les outils ne voient pas, parcours qui décrochent, tâches à automatiser. Scan gratuit, audit, CRO, IA.',
      '/',
      S('hero') + '\n' + S('pourqui') + '\n' + S('references') + '\n' + S('problem') + '\n' + HOME_OFFRES + '\n' + HOME_PROOF + '\n' + S('temoignages') + '\n' +
-     cta_band('Prêt à voir où se cache <em>votre performance ?</em>', 'Un échange de 30 minutes, gratuit et sans engagement. Je vous dis honnêtement si je peux vous aider.', 'home_cta'),
+     cta_band('Où sont vos <em>réservoirs de croissance ?</em>', '30 minutes pour les repérer ensemble, gratuitement et sans engagement. Je vous dis honnêtement si je peux vous aider.', 'home_cta'),
      extra_head=JSONLD)
 
 page('offres.html',
      'Offres PME : scan, audit des conversions, formation | Metricmind',
      'Scan gratuit, audit mesure & conversions à prix fixe, formation GA4 et Looker Studio, accompagnement continu : les offres Metricmind pour les PME.',
      '/offres',
-     page_head('Offres PME', 'Mesurer, corriger, optimiser vos conversions',
+     page_head('Offres PME', 'Trouver vos réservoirs de croissance, puis les exploiter',
                "Des offres pensées pour les PME qui investissent en acquisition. On diagnostique, on améliore, puis votre équipe apprend à s'en servir seule. Par où commencer ? Par le scan gratuit.") +
      OFFRES_NAV +
      '\n' + offres + '\n' + S('expertises') + '\n' + FAQ_HTML + '\n' +
@@ -200,8 +200,8 @@ page('ia.html',
      'IA et automatisation pour votre marketing | Metricmind',
      'Reporting automatique, assistant connecté à GA4, automatisations marketing et agents data : l’IA appliquée à votre marketing, construite sur une mesure fiable.',
      '/ia',
-     page_head('IA & automatisation', 'L’IA appliquée à votre marketing et à vos données',
-               'Des automatisations et des assistants branchés sur vos outils (GA4, Ads, CRM), construits sur une mesure fiable. On part d’un cas d’usage précis, on le teste sur vos données, et on mesure ce qu’il change.') +
+     page_head('IA & automatisation', 'Devenir AI ready, en partant de vos données',
+               'Une IA branchée sur des données fausses donne des réponses fausses. Je vous aide à poser une base fiable, puis à automatiser ce qui vous fait perdre du temps : reporting, suivi des leads, alertes.') +
      '\n' + S('ia') + '\n' + ia_faq_html + '\n' +
      cta_band('Un cas d’usage en <em>tête ?</em>', 'Parlons-en 30 minutes : je vous dis s’il est faisable, avec quelles données, et ce qu’il peut vous faire gagner.', 'ia_cta'),
      extra_head=IA_LD)
