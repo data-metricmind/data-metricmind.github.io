@@ -357,3 +357,8 @@ footer{background:var(--bg)}
   nav.open .nav-links{background:var(--bg)}
 }
 h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
+.pq-grid{grid-template-columns:repeat(3,1fr)}
+#pour-qui{padding-top:40px}
+.on-group{flex-basis:100%;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin-top:.6rem}
+.on-group:first-child{margin-top:0}
+@media(max-width:900px){.pq-grid{grid-template-columns:1fr}}
