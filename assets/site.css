@@ -367,3 +367,4 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 .hstat span{max-width:150px;display:block}
 @media(max-width:900px){.hero-stats{grid-template-columns:repeat(2,1fr)!important;text-align:left!important}}
 @media(min-width:901px){.hero-stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:2.2rem}}
+.footer-li{display:inline-flex;align-items:center;gap:.35rem}
