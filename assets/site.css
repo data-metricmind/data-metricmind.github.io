@@ -386,3 +386,9 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 .role-you .role-h{color:var(--mint)}
 .role-you li{color:#E8E8F0}
 @media(max-width:900px){.fit-grid,.roles-grid{grid-template-columns:1fr}}
+
+/* Hero : schéma plus lisible */
+.hero-visual{box-shadow:0 18px 40px -18px rgba(28,28,46,.25);border-color:#DAD8D0}
+.hv-title{font-size:.85rem;color:var(--ink2)}
+.hv-step{background:#EEEDE6;border:1px solid #E2E0D8}
+.hv-step.hv-end{background:var(--navy);color:#fff;border-color:var(--navy)}
