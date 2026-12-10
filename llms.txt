@@ -11,7 +11,7 @@ Offres :
 5. En option : accompagnement continu, rôle de référent data à temps partagé.
 Aussi : IA & automatisation appliquées au marketing (reporting automatique, assistant connecté à GA4 en lecture seule, automatisations n8n ou Make, agents data BigQuery), toujours construites sur une mesure fiable.
 
-Expertise : Google Analytics 4, Google Tag Manager, tracking server-side (sGTM, Addingwell, Stape ; partenaire Addingwell), Shopify, Consent Mode v2, Adobe Analytics, Piano Analytics, BigQuery, dbt, Looker Studio, Optimizely, Microsoft Clarity.
+Expertise : Google Analytics 4, Google Tag Manager, tracking server-side (sGTM, Addingwell, Stape ; partenaire Addingwell), Shopify, Consent Mode v2, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), BigQuery, dbt, Looker Studio, Optimizely, Microsoft Clarity.
 
 Certifications : Google Analytics, Piano Analytics, Commanders Act. Partenaire Addingwell.
 
