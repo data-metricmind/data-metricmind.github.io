@@ -4,7 +4,7 @@
 
 Offres pour les PME :
 
-1. Scan tracking & consentement (gratuit) : les outils de mesure et de publicité présents sur un site, avant choix, après refus et après acceptation du bandeau cookies, restitués en 30 minutes.
+1. Diagnostic offert (30 minutes) : les outils de mesure et de publicité présents sur un site, avant choix, après refus et après acceptation du bandeau cookies, restitués en 30 minutes.
 2. Audit mesure & conversions (prix fixe) : localisation des conversions perdues ou mal attribuées (GA4, GTM, Google Ads, Meta, LinkedIn, CRM) et pilotage des corrections avec l'agence ou l'équipe du client.
 3. Optimisation CRO : analyse du parcours (Clarity, GA4), backlog de tests priorisé, pilotage des itérations et tests A/B.
 4. Formation & autonomie : formation des équipes marketing à GA4, Looker Studio et Google Tag Manager sur leurs propres données.

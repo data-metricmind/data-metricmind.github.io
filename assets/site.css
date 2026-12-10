@@ -368,3 +368,21 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 @media(max-width:900px){.hero-stats{grid-template-columns:repeat(2,1fr)!important;text-align:left!important}}
 @media(min-width:901px){.hero-stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:2.2rem}}
 .footer-li{display:inline-flex;align-items:center;gap:.35rem}
+
+/* ---------- Pour qui / pas pour vous, qui fait quoi ---------- */
+.hero-note{margin-top:.9rem;font-size:.85rem;color:var(--ink2)}
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
+.fit,.role{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:1.75rem 2rem}
+.fit-h,.role-h{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 1rem}
+.fit-yes .fit-h,.role-h{color:var(--blue)}
+.fit-no .fit-h{color:#9A3412}
+.fit ul,.role ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.fit li,.role li{position:relative;padding-left:1.5rem;font-size:.95rem;line-height:1.6;color:var(--ink)}
+.fit-yes li::before,.role li::before{content:"";position:absolute;left:0;top:.62em;width:.6rem;height:2px;background:var(--mint)}
+.fit-no li::before{content:"";position:absolute;left:0;top:.62em;width:.6rem;height:2px;background:#C2410C}
+.fit-no{background:transparent}
+.roles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2rem}
+.role-you{background:var(--navy);border-color:var(--navy)}
+.role-you .role-h{color:var(--mint)}
+.role-you li{color:#E8E8F0}
+@media(max-width:900px){.fit-grid,.roles-grid{grid-template-columns:1fr}}
