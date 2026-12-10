@@ -19,7 +19,7 @@
   +'body.cc-open{overflow:hidden}body.cc-open .float-cta{display:none!important}'
   +'@media(max-width:600px){.cc{left:0;right:0;top:auto;bottom:0;transform:none;width:auto;border-radius:18px 18px 0 0;padding:1.5rem 1.3rem calc(1.3rem + env(safe-area-inset-bottom))}}';
   var html='<div class="cc-t" id="cc-title">Vos choix de cookies</div>'
-  +'<p class="cc-d" id="cc-desc">J\'utilise des cookies de mesure d\'audience pour comprendre comment le site est utilisé et l\'améliorer. Rien n\'est déposé sans votre accord, et vous pouvez changer d\'avis à tout moment. <a href="/mentions-legales.html#cookies">Détails</a></p>'
+  +'<p class="cc-d" id="cc-desc">Nous utilisons des cookies de mesure d\'audience pour comprendre comment le site est utilisé et l\'améliorer. Rien n\'est déposé sans votre accord, et vous pouvez changer d\'avis à tout moment. <a href="/mentions-legales.html#cookies">Détails</a></p>'
   +'<div class="cc-prefs">'
   +'<label class="cc-opt"><span><strong>Mesure d\'audience</strong>Statistiques de visite et d\'usage (Google Analytics, Microsoft Clarity).</span><input type="checkbox" id="cc-a"></label>'
   +'<label class="cc-opt"><span><strong>Marketing</strong>Mesure des campagnes publicitaires (Google Ads, LinkedIn).</span><input type="checkbox" id="cc-m"></label>'
