@@ -1,8 +1,8 @@
 # Metricmind
 
-> Metricmind est le cabinet de Malick Ba, consultant senior Data & Performance depuis 2008 (Bois-Colombes, France). Il aide les PME à mesurer correctement leurs conversions : du clic publicitaire jusqu'au lead ou à la vente, en passant par le tracking, le bandeau cookies (Consent Mode v2) et le CRM.
+> Metricmind est le cabinet de Malick Ba, consultant senior Data & Performance depuis 2008 (Bois-Colombes, France). Il aide les entreprises à mesurer correctement leurs conversions : du clic publicitaire jusqu'au lead ou à la vente, en passant par le tracking, le bandeau cookies (Consent Mode v2) et le CRM.
 
-Offres pour les PME :
+Offres :
 
 1. Diagnostic offert (30 minutes) : les outils de mesure et de publicité présents sur un site, avant choix, après refus et après acceptation du bandeau cookies, restitués en 30 minutes.
 2. Audit mesure & conversions (prix fixe) : localisation des conversions perdues ou mal attribuées (GA4, GTM, Google Ads, Meta, LinkedIn, CRM) et pilotage des corrections avec l'agence ou l'équipe du client.
@@ -22,7 +22,7 @@ Résultats représentatifs : +15 % de conversions visibles grâce au server-side
 ## Pages
 
 - [Accueil](https://metricmind.fr/) : positionnement et résumé des offres
-- [Offres](https://metricmind.fr/offres) : détail des offres PME et questions fréquentes
+- [Offres](https://metricmind.fr/offres) : détail des offres et questions fréquentes
 - [IA & automatisation](https://metricmind.fr/ia) : usages concrets de l'IA sur les données marketing
 - [Cas clients](https://metricmind.fr/cas-clients) : études de cas et témoignages
 - [À propos](https://metricmind.fr/a-propos) : parcours de Malick Ba et outils maîtrisés
