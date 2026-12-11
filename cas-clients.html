@@ -119,6 +119,7 @@ function gtag(){dataLayer.push(arguments);}
         <p>Sur Safari, majoritaire sur mobile, ITP limite à 7 jours les cookies posés par un serveur dont l'IP ne correspond pas à celle du site. Le GTM server-side tournait sur un sous-domaine hébergé ailleurs : l'identifiant GA4, les cookies Meta et le clic Google Ads expiraient au bout d'une semaine. Un visiteur qui revenait passait pour un nouveau, et un clic n'était plus relié à un achat dix jours plus tard. Mission : servir le tracking depuis le domaine du site, via un reverse proxy (Azure Front Door) vers le conteneur server-side hébergé chez <a href="https://www.addingwell.com/" target="_blank" rel="noopener">Addingwell</a>. Le snippet GTM et les hits GA4 passent par le domaine du site, et Meta CAPI pose ses cookies côté serveur, sans pixel navigateur.</p>
         <p><strong style="color:var(--ink)">Résultat :</strong> des cookies first-party de 400 jours au lieu de 7, un consentement inchangé (même bandeau, même Consent Mode, rien ne se déclenche avant le choix), des volumes contrôlés chaque jour dans BigQuery pendant la bascule et une version de retour arrière prête dans GTM. Les effets sur l'attribution se lisent sur plusieurs semaines.</p>
         <div class="cas-tags"><span class="cas-tag">Server-side</span><span class="cas-tag">Addingwell</span><span class="cas-tag">Reverse proxy</span><span class="cas-tag">Safari ITP</span><span class="cas-tag">Meta CAPI</span><span class="cas-tag">Consent Mode</span></div>
+        <a href="https://www.addingwell.com/" class="cas-cta-link cas-partner-link" target="_blank" rel="noopener">Découvrir Addingwell, notre partenaire server-side ↗</a><br>
         <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
       </div>
     </div>
@@ -211,25 +212,25 @@ function gtag(){dataLayer.push(arguments);}
   <h2 id="temo-title">Ce qu'en disent nos clients</h2>
   <div class="temo-grid">
     <div class="temo">
-      <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <div class="temo-mark" aria-hidden="true">“</div>
       <p class="temo-q">"Écoute active, vraie compréhension des problèmes et forte expertise e-commerce. Malick a mis en place un tableau de suivi de performance très détaillé, clair et actionnable. Ce que j'ai trouvé particulièrement efficace : le pilotage chiffres à l'appui, le suivi du plan d'action, la mesure de l'impact de chaque initiative, et des décisions systématiquement ancrées dans les données."</p>
       <div class="temo-a"><div class="temo-av" aria-hidden="true">HZ</div><div><div class="temo-name">Hoopzi</div><div class="temo-role">Client e-commerce</div></div></div>
     </div>
     <div class="temo">
-      <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <div class="temo-mark" aria-hidden="true">“</div>
       <p class="temo-q">"J'ai eu le plaisir de collaborer avec Malick sur plusieurs projets d'analyse de données et son expertise a été déterminante. Malick n'est pas seulement un excellent consultant, c'est un véritable problem solver. Il m'a aidé à débloquer des situations complexes en apportant des solutions analytiques précises et structurées. Je recommande vivement Malick pour toute entreprise cherchant un expert capable de transformer la donnée en valeur concrète."</p>
       <div class="temo-a"><div class="temo-av" aria-hidden="true">XB</div><div><div class="temo-name">Xavier B. - XT Solutions Web</div><div class="temo-role">Projet e-commerce Shopify</div></div></div>
     </div>
     <!-- A COMPLETER puis retirer les marqueurs de commentaire pour l'afficher : témoignage Dentsu iProspect (citation exacte, accord écrit pour publier le nom)
     <div class="temo">
-      <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <div class="temo-mark" aria-hidden="true">“</div>
       <p class="temo-q">"[CITATION EXACTE DU TÉMOIGNAGE]"</p>
       <div class="temo-a"><div class="temo-av" aria-hidden="true">DI</div><div><div class="temo-name">[Prénom N.] - Dentsu iProspect</div><div class="temo-role">[Fonction, type de projet]</div></div></div>
     </div>
     -->
     <!-- A COMPLETER puis retirer les marqueurs de commentaire pour l'afficher : témoignage PFG (citation exacte, accord écrit pour publier le nom)
     <div class="temo">
-      <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <div class="temo-mark" aria-hidden="true">“</div>
       <p class="temo-q">"[CITATION EXACTE DU TÉMOIGNAGE]"</p>
       <div class="temo-a"><div class="temo-av" aria-hidden="true">PF</div><div><div class="temo-name">[Prénom N.] - PFG</div><div class="temo-role">[Fonction, type de projet]</div></div></div>
     </div>

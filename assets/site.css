@@ -411,3 +411,5 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 .cas-shots:hover img:nth-child(1){transform:rotateY(10deg) rotateX(3deg) translateX(4%) scale(.94)}
 .cas-shots:hover img:nth-child(3){transform:rotateY(-10deg) rotateX(3deg) translateX(-4%) scale(.94)}
 @media(max-width:700px){.cas-shots{grid-template-columns:1fr;gap:1rem;padding:1.2rem}.cas-shots img,.cas-shots img:nth-child(n){transform:none}}
+.temo-mark{font-family:var(--serif);font-size:3rem;line-height:.6;color:var(--mint);margin:.4rem 0 .6rem;height:1.4rem}
+.cas-partner-link{margin-right:1.5rem}
