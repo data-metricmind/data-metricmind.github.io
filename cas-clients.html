@@ -80,7 +80,7 @@ function gtag(){dataLayer.push(arguments);}
 
 <section class="page-head">
   <h1>Quelques missions, et ce qu’elles ont changé</h1>
-  <p>Quelques missions représentatives, anonymisées, et ce qu’en disent nos clients.</p>
+  <p>Quelques missions représentatives, anonymisées, et ce qu’en disent les clients.</p>
 </section>
 
 <section id="cas" aria-labelledby="cas-title">
@@ -121,7 +121,7 @@ function gtag(){dataLayer.push(arguments);}
         <p>Sur Safari, majoritaire sur mobile, ITP limite à 7 jours les cookies posés par un serveur dont l'IP ne correspond pas à celle du site. Le GTM server-side tournait sur un sous-domaine hébergé ailleurs : l'identifiant GA4, les cookies Meta et le clic Google Ads expiraient au bout d'une semaine. Un visiteur qui revenait passait pour un nouveau, et un clic n'était plus relié à un achat dix jours plus tard. Mission : servir le tracking depuis le domaine du site, via un reverse proxy (Azure Front Door) vers le conteneur server-side hébergé chez <a href="https://www.addingwell.com/" target="_blank" rel="noopener">Addingwell</a>. Le snippet GTM et les hits GA4 passent par le domaine du site, et Meta CAPI pose ses cookies côté serveur, sans pixel navigateur.</p>
         <p><strong style="color:var(--ink)">Résultat :</strong> des cookies first-party de 400 jours au lieu de 7, un consentement inchangé (même bandeau, même Consent Mode, rien ne se déclenche avant le choix), des volumes contrôlés chaque jour dans BigQuery pendant la bascule et une version de retour arrière prête dans GTM. Les effets sur l'attribution se lisent sur plusieurs semaines.</p>
         <div class="cas-tags"><span class="cas-tag">Server-side</span><span class="cas-tag">Addingwell</span><span class="cas-tag">Reverse proxy</span><span class="cas-tag">Safari ITP</span><span class="cas-tag">Meta CAPI</span><span class="cas-tag">Consent Mode</span></div>
-        <a href="https://www.addingwell.com/" class="cas-cta-link cas-partner-link" target="_blank" rel="noopener">Découvrir Addingwell, notre partenaire server-side ↗</a><br>
+        <a href="https://www.addingwell.com/" class="cas-cta-link cas-partner-link" target="_blank" rel="noopener">Découvrir Addingwell, partenaire server-side de Metricmind ↗</a><br>
         <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
       </div>
     </div>
@@ -211,7 +211,7 @@ function gtag(){dataLayer.push(arguments);}
 </section>
 
 <section id="temoignages" aria-labelledby="temo-title">
-  <h2 id="temo-title">Ce qu'en disent nos clients</h2>
+  <h2 id="temo-title">Ce qu'en disent les clients</h2>
   <div class="temo-grid">
     <div class="temo">
       <div class="temo-mark" aria-hidden="true">“</div>
@@ -242,7 +242,7 @@ function gtag(){dataLayer.push(arguments);}
 
 <section class="cta-band">
   <h2>Une situation <em>similaire ?</em></h2>
-  <p>Parlons-en. 30 minutes suffisent pour savoir si nous pouvons vous aider.</p>
+  <p>Parlons-en. 30 minutes suffisent pour savoir ce qui peut être fait.</p>
   <div class="actions">
     <a href="/contact" class="btn-p" data-lead="cas_cta">Parlons de votre situation →</a>
     <a href="/contact?sujet=Diagnostic" class="btn-g" data-lead="cas_cta_diagnostic">Demander mon diagnostic offert</a>
