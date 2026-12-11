@@ -398,3 +398,5 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 .cas-shots img{width:100%;height:auto;border-radius:8px;border:1px solid var(--border)}
 .cas-note{font-size:.75rem!important;color:var(--ink3)!important;margin:.2rem 0 1rem!important}
 @media(max-width:700px){.cas-shots{grid-template-columns:1fr}}
+.partner a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(127,224,198,.5)}
+.cas-body p a{color:var(--blue);font-weight:600}
