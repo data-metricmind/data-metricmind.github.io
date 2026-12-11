@@ -45,6 +45,8 @@ def head(title, desc, path, extra=''):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta name="twitter:card" content="summary">
+<style>html.mm-locked body>*:not(#mm-gate){{visibility:hidden}}</style>
+<script>try{{if(localStorage.getItem('mm_access')!=='4380859c')document.documentElement.classList.add('mm-locked')}}catch(e){{document.documentElement.classList.add('mm-locked')}}</script>
 {extra}{TRACKING}<link rel="stylesheet" href="/assets/site.css">
 '''
 

@@ -74,3 +74,27 @@
       .catch(function(err){console.warn('[form] Web3Forms:',err&&err.message);showErr('L\'envoi n\'a pas abouti'+(err&&err.message?' ('+String(err.message).replace(/[<>&]/g,'')+')':'')+'.'+fallback);btn.disabled=false;btn.textContent='Envoyer le message →';});
   });
 })();
+
+/* Accès par code, le temps des changements */
+(function(){
+  var H='4380859c3f99b15358924c960b648f5e0818bdbe3f0df779a4024957b2e70313';
+  var root=document.documentElement;
+  if(!root.classList.contains('mm-locked'))return;
+  function build(){
+    var g=document.createElement('div');g.id='mm-gate';
+    g.innerHTML='<form class="mm-gate-box" autocomplete="off"><div class="mm-gate-logo">METRICMIND</div><h1>Site en cours de mise à jour</h1><p>Le site revient très vite. Si vous avez un code d’accès, saisissez-le ci-dessous.</p><label for="mm-code" class="sr-only">Code d’accès</label><input id="mm-code" type="password" placeholder="Code d’accès" required><button type="submit" class="btn-p">Entrer</button><p class="mm-gate-err" role="alert"></p><p class="mm-gate-contact">Une question ? <a href="mailto:contact@metricmind.fr">contact@metricmind.fr</a></p></form>';
+    document.body.appendChild(g);
+    var f=g.querySelector('form'),i=g.querySelector('input'),e=g.querySelector('.mm-gate-err');
+    i.focus();
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=(i.value||'').trim();
+      crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(b){
+        var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');
+        if(h===H){try{localStorage.setItem('mm_access','4380859c')}catch(_){}root.classList.remove('mm-locked');g.remove();}
+        else{e.textContent='Code incorrect.';i.select();}
+      });
+    });
+  }
+  if(document.body)build();else document.addEventListener('DOMContentLoaded',build);
+})();
