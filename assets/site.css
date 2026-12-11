@@ -400,3 +400,14 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 @media(max-width:700px){.cas-shots{grid-template-columns:1fr}}
 .partner a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(127,224,198,.5)}
 .cas-body p a{color:var(--blue);font-weight:600}
+
+/* Captures en perspective sur fond navy */
+.cas-shots{position:relative;grid-template-columns:1fr 1fr 1fr;gap:0;padding:2.2rem 1.5rem 2.6rem;border-radius:14px;overflow:hidden;
+  background:radial-gradient(120% 90% at 15% 0%,rgba(0,168,130,.35) 0%,rgba(0,168,130,0) 55%),linear-gradient(135deg,#1C1C2E 0%,#252542 100%);perspective:1400px}
+.cas-shots img{border:none;border-radius:8px;box-shadow:0 24px 48px -16px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);transition:transform .35s ease}
+.cas-shots img:nth-child(1){transform:rotateY(18deg) rotateX(6deg) translateX(8%) scale(.92);z-index:1}
+.cas-shots img:nth-child(2){transform:translateY(-4%) scale(1.02);z-index:3;position:relative}
+.cas-shots img:nth-child(3){transform:rotateY(-18deg) rotateX(6deg) translateX(-8%) scale(.92);z-index:2}
+.cas-shots:hover img:nth-child(1){transform:rotateY(10deg) rotateX(3deg) translateX(4%) scale(.94)}
+.cas-shots:hover img:nth-child(3){transform:rotateY(-10deg) rotateX(3deg) translateX(-4%) scale(.94)}
+@media(max-width:700px){.cas-shots{grid-template-columns:1fr;gap:1rem;padding:1.2rem}.cas-shots img,.cas-shots img:nth-child(n){transform:none}}
