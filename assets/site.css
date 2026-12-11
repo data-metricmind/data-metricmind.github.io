@@ -413,3 +413,18 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 @media(max-width:700px){.cas-shots{grid-template-columns:1fr;gap:1rem;padding:1.2rem}.cas-shots img,.cas-shots img:nth-child(n){transform:none}}
 .temo-mark{font-family:var(--serif);font-size:3rem;line-height:.6;color:var(--mint);margin:.4rem 0 .6rem;height:1.4rem}
 .cas-partner-link{margin-right:1.5rem}
+
+/* Page d'accès par code */
+#mm-gate{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:1.5rem;
+  background:radial-gradient(90% 70% at 20% 0%,rgba(0,168,130,.25),rgba(0,168,130,0) 60%),#1C1C2E;visibility:visible}
+.mm-gate-box{width:100%;max-width:420px;background:#fff;border-radius:16px;padding:2.4rem 2rem;display:flex;flex-direction:column;gap:.9rem;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.mm-gate-logo{font-weight:700;letter-spacing:.14em;font-size:.8rem;color:#00805F}
+.mm-gate-box h1{font-family:var(--serif);font-size:1.6rem;line-height:1.2;margin:0;color:#1C1C2E}
+.mm-gate-box p{margin:0;color:#44475A;font-size:.95rem;line-height:1.55}
+.mm-gate-box input{font:inherit;padding:.8rem 1rem;border:1px solid #D6D3CA;border-radius:8px}
+.mm-gate-box input:focus{outline:2px solid #00A882;border-color:#00A882}
+.mm-gate-box button{border:none;cursor:pointer;font:inherit;font-weight:600}
+.mm-gate-err{color:#B4501E!important;font-size:.85rem!important;min-height:1.2em}
+.mm-gate-contact{font-size:.85rem!important}
+.mm-gate-contact a{color:#00805F}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
