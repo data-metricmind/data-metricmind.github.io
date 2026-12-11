@@ -87,19 +87,63 @@ function gtag(){dataLayer.push(arguments);}
     <div class="cas-card" onclick="toggleCas(this,event)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleCas(this,event)}">
       <div class="cas-head">
         <div class="cas-meta">
-          <span class="cas-sector">E-commerce · Pharma · International</span>
-          <span class="cas-name">Architecture server-side, GTG & programme CRO</span>
+          <span class="cas-sector">Treated · Santé en ligne · International</span>
+          <span class="cas-name">Head of Data : bâtir la data et la mesure d'un groupe présent dans 10 pays</span>
         </div>
-        <div class="cas-kpi" aria-label="Résultats clés">
-          <div class="kpi"><strong>+15%</strong><span>conversions visibles</span></div>
-          <div class="kpi"><strong>10</strong><span>pays</span></div>
+        <div class="cas-kpi">
+          <div class="kpi"><strong>+15 %</strong><span>conversions visibles</span></div>
+          <div class="kpi"><strong>~15</strong><span>sites migrés vers GA4</span></div>
         </div>
         <div class="cas-arrow" aria-hidden="true">↓</div>
       </div>
       <div class="cas-body" aria-hidden="true">
-        <p>Un groupe e-commerce pharma présent sur 10 pays perdait de la donnée critique : collecte côté client dégradée par les bloqueurs et le consentement. Mission : cadrage de la migration vers une architecture server-side, déploiement de Google Tag Gateway avec sGTM pour une collecte first-party fiable, refonte du plan de marquage et pilotage d'un programme CRO sur 12 mois.</p>
-        <p><strong style="color:var(--ink)">Résultat :</strong> +15 % de conversions visibles dans la mesure, collecte first-party robuste sur l'ensemble des 10 pays, équipes autonomes sur le pilotage quotidien.</p>
-        <div class="cas-tags"><span class="cas-tag">Server-side</span><span class="cas-tag">GTG + sGTM</span><span class="cas-tag">GA4</span><span class="cas-tag">CRO</span><span class="cas-tag">Multi-pays</span></div>
+        <p>En 2019, pas d'équipe data : Google Analytics 360, le CRM et les campagnes étaient là, mais tout passait par des Google Sheets croisés à la main. Mission : fiabiliser la collecte, réconcilier les sources dans BigQuery (SQL, dbt), migrer d'Universal Analytics vers GA4 dès 2022 sur une quinzaine de sites en Europe, dont une nouvelle marque en lancement, puis passer à une architecture server-side (Google Tag Gateway et sGTM).</p>
+        <p><strong style="color:var(--ink)">Résultat :</strong> +15 % de conversions à nouveau visibles grâce au server-side, une collecte first-party fiable sur les 10 pays, et une culture data installée : un chef de projet finit par signaler de lui-même un tracking oublié sur une mise en production.</p>
+        <div class="cas-tags"><span class="cas-tag">BigQuery</span><span class="cas-tag">dbt</span><span class="cas-tag">Migration GA4</span><span class="cas-tag">Server-side</span><span class="cas-tag">GTG + sGTM</span><span class="cas-tag">Multi-pays</span></div>
+        <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
+      </div>
+    </div>
+    <div class="cas-card" onclick="toggleCas(this,event)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleCas(this,event)}">
+      <div class="cas-head">
+        <div class="cas-meta">
+          <span class="cas-sector">Treated · Santé en ligne · International</span>
+          <span class="cas-name">Création d'un dashboard de pilotage : acquisition, abonnements, rétention</span>
+        </div>
+        <div class="cas-kpi">
+          <div class="kpi"><strong>6</strong><span>volets d'analyse</span></div>
+          <div class="kpi"><strong>1</strong><span>source commune</span></div>
+        </div>
+        <div class="cas-arrow" aria-hidden="true">↓</div>
+      </div>
+      <div class="cas-body" aria-hidden="true">
+        <p>Point de départ : un dashboard répond à une question, pas à toutes. Mission : consolider les données GA4 et les données d'abonnement dans BigQuery, puis construire dans Looker Studio un dashboard en 6 volets : acquisition, revenus et marge, comportement, rétention, segmentation (RFM, ABC, risque de churn) et CRO. Chaque vue se filtre par pays, canal, produit et statut d'abonnement. Un agent conversationnel permet ensuite d'interroger les données en langage naturel.</p>
+        <p><strong style="color:var(--ink)">Résultat :</strong> toute la chaîne devient visible, du clic à la commande expédiée. Un expert SEA qui pilotait au ROAS découvre la part des transactions réellement validées, avec ce retour : « je n'avais jamais eu ce niveau de détail ».</p>
+        <div class="cas-shots">
+          <img src="/assets/cas/treated-abonnements.webp" alt="Dashboard Treated, vue évolution des abonnements (données floutées)" loading="lazy" width="1094" height="893">
+          <img src="/assets/cas/treated-traffic.webp" alt="Dashboard Treated, vue acquisition et trafic par marché (données floutées)" loading="lazy" width="1094" height="800">
+          <img src="/assets/cas/treated-rfm.webp" alt="Dashboard Treated, vue segmentation RFM (données floutées)" loading="lazy" width="1093" height="957">
+        </div>
+        <p class="cas-note">Captures volontairement floutées : les données restent confidentielles.</p>
+        <div class="cas-tags"><span class="cas-tag">Looker Studio</span><span class="cas-tag">BigQuery</span><span class="cas-tag">GA4</span><span class="cas-tag">Segmentation RFM</span><span class="cas-tag">Churn</span><span class="cas-tag">Agent IA</span></div>
+        <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
+      </div>
+    </div>
+    <div class="cas-card" onclick="toggleCas(this,event)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleCas(this,event)}">
+      <div class="cas-head">
+        <div class="cas-meta">
+          <span class="cas-sector">Treated · Santé en ligne · International</span>
+          <span class="cas-name">Programme CRO : tester plus, et faire tourner le process</span>
+        </div>
+        <div class="cas-kpi">
+          <div class="kpi"><strong>20-25</strong><span>tests par an</span></div>
+          <div class="kpi"><strong>2</strong><span>bandes de tests en parallèle</span></div>
+        </div>
+        <div class="cas-arrow" aria-hidden="true">↓</div>
+      </div>
+      <div class="cas-body" aria-hidden="true">
+        <p>Mission : construire un process CRO de A à Z sur Optimizely : briefs, workflow, tests utilisateurs, les bonnes personnes autour de la table et des points récurrents, puis le faire tourner sans dépendre d'une seule personne. L'IA accélère aujourd'hui les briefs design et les maquettes, générées à partir de captures du site.</p>
+        <p><strong style="color:var(--ink)">Résultat :</strong> 20 à 25 tests mis en production par an, sur deux bandes de tests en parallèle, et davantage d'itérations dans le même temps grâce à l'IA.</p>
+        <div class="cas-tags"><span class="cas-tag">CRO</span><span class="cas-tag">Optimizely</span><span class="cas-tag">User testing</span><span class="cas-tag">Process</span><span class="cas-tag">IA</span></div>
         <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
       </div>
     </div>
@@ -138,31 +182,6 @@ function gtag(){dataLayer.push(arguments);}
         <p>Dentsu, via son agence iProspect, avait besoin de renforcer sa compétence analytics pour répondre aux attentes de ses clients grands comptes. Mission : accompagner la montée en compétences des équipes (GA4, recette, implémentation), appuyer les réponses aux appels d'offres et les phases commerciales, et mener des missions d'accompagnement mesure pour les clients annonceurs.</p>
         <p><strong style="color:var(--ink)">Résultat :</strong> équipes autonomes sur GA4, méthodologies documentées et réutilisables, un volet analytics solide dans les réponses aux appels d'offres et les propositions commerciales.</p>
         <div class="cas-tags"><span class="cas-tag">GA4</span><span class="cas-tag">Formation</span><span class="cas-tag">Appels d'offres</span><span class="cas-tag">Avant-vente</span><span class="cas-tag">Mesure</span></div>
-        <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
-      </div>
-    </div>
-    <div class="cas-card" onclick="toggleCas(this,event)" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleCas(this,event)}">
-      <div class="cas-head">
-        <div class="cas-meta">
-          <span class="cas-sector">Treated · Santé en ligne · International</span>
-          <span class="cas-name">Création d'un dashboard de pilotage : acquisition, abonnements, rétention</span>
-        </div>
-        <div class="cas-kpi">
-          <div class="kpi"><strong>6</strong><span>volets d'analyse</span></div>
-          <div class="kpi"><strong>1</strong><span>outil de pilotage</span></div>
-        </div>
-        <div class="cas-arrow" aria-hidden="true">↓</div>
-      </div>
-      <div class="cas-body" aria-hidden="true">
-        <p>Treated, service de santé en ligne par abonnement présent dans plusieurs pays, suivait son activité dans des rapports éclatés. Mission : consolider les données GA4 et les données d'abonnement, puis construire dans Looker Studio un dashboard en 6 volets : acquisition, revenus et marge, comportement, rétention, segmentation (RFM, ABC, risque de churn) et CRO. Chaque vue se filtre par pays, canal, produit et statut d'abonnement.</p>
-        <p><strong style="color:var(--ink)">Résultat :</strong> un seul outil pour suivre acquisition, abonnements, revenus et rétention par marché et par canal, et repérer les segments de clients à réactiver.</p>
-        <div class="cas-shots">
-          <img src="/assets/cas/treated-abonnements.webp" alt="Dashboard Treated, vue évolution des abonnements (données floutées)" loading="lazy" width="1094" height="893">
-          <img src="/assets/cas/treated-traffic.webp" alt="Dashboard Treated, vue acquisition et trafic par marché (données floutées)" loading="lazy" width="1094" height="800">
-          <img src="/assets/cas/treated-rfm.webp" alt="Dashboard Treated, vue segmentation RFM (données floutées)" loading="lazy" width="1093" height="957">
-        </div>
-        <p class="cas-note">Captures volontairement floutées : les données restent confidentielles.</p>
-        <div class="cas-tags"><span class="cas-tag">Looker Studio</span><span class="cas-tag">GA4</span><span class="cas-tag">Segmentation RFM</span><span class="cas-tag">Churn</span><span class="cas-tag">Multi-pays</span></div>
         <a href="/contact" class="cas-cta-link">Situation similaire ? Parlons-en →</a>
       </div>
     </div>
