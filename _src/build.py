@@ -34,10 +34,10 @@ def head(title, desc, path, extra=''):
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#F7F6F3">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Metricmind">
@@ -161,7 +161,7 @@ page('offres.html',
      'Diagnostic offert, audit mesure & conversions à prix fixe, formation GA4 et Looker Studio, accompagnement continu : les offres Metricmind.',
      '/offres',
      page_head('', 'Trouver vos réservoirs de croissance, puis les exploiter',
-               "Des offres pensées pour les entreprises qui investissent en acquisition. On diagnostique, on améliore, puis votre équipe apprend à s'en servir seule. Par où commencer ? Par le diagnostic offert.") +
+               "Diagnostiquer, améliorer, puis rendre votre équipe autonome. Pour commencer : le diagnostic offert.") +
      OFFRES_NAV +
      '\n' + offres + '\n' + S('roles') + '\n' + FAQ_HTML + '\n' +
      cta_band('Vous ne savez pas par où <em>commencer ?</em>', 'Commencez par le diagnostic offert : en 30 minutes, on sait ce qui mérite votre attention.', 'offres_cta'),
