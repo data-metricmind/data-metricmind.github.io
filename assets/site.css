@@ -15,7 +15,7 @@
   --white:#FFFFFF;
   --navy:#1C1C2E;
   --mint:#00A882;
-  --serif:'Inter Tight','Inter',sans-serif;
+  --serif:'Archivo','Inter',sans-serif;
   --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 }
 html{scroll-behavior:smooth}
@@ -441,3 +441,90 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
   .cas-sector{line-height:1.5}
   .cas-body{padding-left:1.25rem!important;padding-right:1.25rem!important}
 }
+
+/* ===== REBRAND B : fond blanc, haut de page navy, titres Archivo ===== */
+:root{--bg:#FFFFFF;--bg2:#F3F4F6;--bg3:#F3F4F6;--bg4:#F3F4F6;--border:#E5E7EB;--border2:#D1D5DB}
+body{background:#fff}
+nav{background:rgba(255,255,255,.96)!important}
+h1,h2,.ho-t{font-weight:800;letter-spacing:-.02em}
+#hero{background:#1C1C2E;color:#fff}
+.hero-grid{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)!important}
+.hero-glow{background:radial-gradient(ellipse 60% 55% at 80% 30%,rgba(0,168,130,.22) 0%,transparent 70%)!important}
+#hero h1{color:#fff}
+#hero h1 em{color:#00A882;font-style:normal}
+#hero .hero-sub,#hero .hero-note{color:#C9CBD8}
+#hero .hero-stats strong{color:#fff;white-space:nowrap}
+#hero .hero-stats span{color:#A9ACC0}
+#hero .hero-actions a:not(.btn-p){color:#fff;border-color:rgba(255,255,255,.35)}
+#hero .hero-note{border-color:rgba(255,255,255,.25)}
+.hero-visual{box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.hv-step{background:#F3F4F6;border-color:#E5E7EB}
+.hv-step.hv-end{background:#1C1C2E;border-color:#1C1C2E}
+#references{background:#F3F4F6}
+#references .logos-label{color:#6B7280}
+#references .ref{color:#1C1C2E}
+#references .partner{border-color:#D1D5DB;color:#44475A}
+#references .partner strong{color:#1C1C2E}
+#references .partner a{text-decoration-color:rgba(0,128,95,.5)}
+#references .certifs{color:#6B7280}
+#references .certifs strong{color:#1C1C2E}
+.ho,.fit,.role,.cas-card,.offre,.temo{border-radius:6px}
+.ho,.fit{border:none;background:#F3F4F6;box-shadow:none}
+.ho:hover{background:#E9EBEF}
+.fit-no{background:#fff;border:1px solid #E5E7EB}
+.role{border:none;background:#F3F4F6}
+.role-you{background:var(--navy)}
+
+/* ================= REFRESH : fond blanc, navy, titres Archivo ================= */
+:root{--bg:#FFFFFF;--bg2:#F3F4F6;--bg3:#FFFFFF;--bg4:#F3F4F6;--border:#E5E7EB;--border2:#D1D5DB;--serif:'Archivo','Inter',sans-serif}
+body{background:#fff}
+h1,h2,.ho-t,.offre-t,.cas-name,.page-head h1,.contact-title{font-family:var(--serif);font-weight:800;letter-spacing:-.02em}
+.cas-name,.offre-t,.ho-t{font-weight:700;letter-spacing:-.01em}
+nav{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #E5E7EB}
+
+/* Haut de page navy : accueil et pages internes */
+#hero,.page-head{background:#1C1C2E;color:#fff;border-bottom:none}
+#hero .hero-grid{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)}
+#hero .hero-glow{background:radial-gradient(ellipse 60% 55% at 80% 30%,rgba(0,168,130,.22) 0%,transparent 70%)}
+.page-head::before{background:radial-gradient(ellipse 55% 80% at 85% 0%,rgba(0,168,130,.25) 0%,transparent 70%)}
+#hero h1,.page-head h1{color:#fff}
+#hero h1 em{color:var(--mint);font-style:normal}
+.hero-sub,.page-head p{color:#C9CBD8}
+.hero-note{color:#A9ACC0;border-color:rgba(255,255,255,.18)!important}
+.hero-stats strong,.hstat strong{color:#fff;white-space:nowrap}
+.hero-stats span,.hstat span{color:#A9ACC0}
+#hero .btn-g{color:#fff}
+.hero-visual{box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.hv-step{background:#F3F4F6;border-color:#E5E7EB}
+.hv-step.hv-end{background:#1C1C2E;border-color:#1C1C2E}
+
+/* Références en gris clair */
+#references{background:#F3F4F6}
+#references .logos-label{color:#6B7280}
+#references .ref{color:#1C1C2E}
+#references .partner{border-color:#D1D5DB;color:#44475A}
+#references .partner strong{color:#1C1C2E}
+#references .certifs{color:#6B7280}#references .certifs strong{color:#1C1C2E}
+
+/* Cartes plus plates */
+.ho,.fit,.role,.outil,.temo,.offre-sub{background:#F3F4F6;border:none;border-radius:6px;box-shadow:none}
+.ho:hover{background:#E9EBEF;transform:none}
+.fit-no{background:#fff;border:1px solid #E5E7EB}
+.role-you{background:#1C1C2E}
+.offre-main{background:#fff;border:1px solid #E5E7EB;border-radius:6px}
+.offre-main::before{height:3px;background:var(--mint)}
+.cas-card{border-radius:6px;border-color:#E5E7EB}
+.cas-card.open{border-color:#1C1C2E}
+.cas-tag{border-radius:4px}
+.logo-pill{border-radius:4px;background:#F3F4F6;border-color:#E5E7EB}
+.offre-main:target,.offre-sub:target{box-shadow:0 0 0 2px var(--mint)}
+
+/* Bandeaux */
+.cta-band{background:#1C1C2E;color:#fff}
+.cta-band h2{color:#fff}
+.cta-band h2 em{color:var(--mint);font-style:normal}
+.cta-band p{color:#C9CBD8}
+.cta-band .btn-g{color:#fff}
+.ia-band{background:#F3F4F6;border:none}
+footer{background:#fff}
+@media(max-width:700px){#hero .hero-visual{display:none}#hero{padding-bottom:56px}}
