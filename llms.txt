@@ -14,7 +14,8 @@
 ## Études de cas
 
 - Treated (groupe Webcare, santé en ligne, international) : Head of Data depuis 2019. Collecte fiabilisée, sources réconciliées dans BigQuery (SQL, dbt), migration d'Universal Analytics vers GA4 sur une quinzaine de sites en Europe, architecture server-side (Google Tag Gateway et sGTM). Résultat : +15 % de conversions à nouveau visibles sur 10 pays.
-- Treated : plusieurs dashboards Looker Studio créés avec les équipes produit, clinique et service client, dont un dashboard de pilotage en 6 volets (acquisition, revenus, comportement, rétention, segmentation RFM / ABC / risque de churn, CRO) ; identifiant client unique (UID) qui réconcilie les produits par marché ; appui au lifecycle marketing.
+- Treated : réconciliation de toutes les sources de données (site, campagnes, abonnements, commandes, CRM) et plusieurs dashboards Looker Studio créés avec les équipes produit, clinique et service client, dont un dashboard de pilotage en 6 volets (acquisition, revenus, comportement, rétention, segmentation RFM / ABC / risque de churn, CRO) ; appui au lifecycle marketing.
+- Treated : manque repéré avec les équipes produit, puis mise en place d'un identifiant client unique (UID) qui relie les achats d'un même client sur tous les produits, marché par marché.
 - Treated : programme CRO sur Optimizely, 20 à 25 tests par an sur deux bandes en parallèle, tests utilisateurs, IA pour les briefs design et les maquettes.
 - Focused (groupe Webcare, TDAH en ligne, depuis 2025) : reverse proxy server-side avec Addingwell pour servir le tracking depuis le domaine du site et contourner la limite de 7 jours imposée par Safari ITP aux cookies ; cookies first-party de 400 jours, Meta CAPI côté serveur, consentement inchangé.
 - Groupe bancaire international (mission via agence) : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
