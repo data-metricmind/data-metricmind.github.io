@@ -17,7 +17,7 @@
 - Treated : plusieurs dashboards Looker Studio créés avec les équipes produit, clinique et service client, dont un dashboard de pilotage en 6 volets (acquisition, revenus, comportement, rétention, segmentation RFM / ABC / risque de churn, CRO) ; identifiant client unique (UID) qui réconcilie les produits par marché ; appui au lifecycle marketing.
 - Treated : programme CRO sur Optimizely, 20 à 25 tests par an sur deux bandes en parallèle, tests utilisateurs, IA pour les briefs design et les maquettes.
 - Focused (groupe Webcare, TDAH en ligne, depuis 2025) : reverse proxy server-side avec Addingwell pour servir le tracking depuis le domaine du site et contourner la limite de 7 jours imposée par Safari ITP aux cookies ; cookies first-party de 400 jours, Meta CAPI côté serveur, consentement inchangé.
-- Banque internationale : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
+- Groupe bancaire international (mission via agence) : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
 - iProspect (Dentsu) : au sein de l'équipe, audits et mises en conformité (consentement, balises), conseils sur l'architecture de mesure et la remontée des conversions, montée en compétences de consultants sur Adobe Analytics et Piano Analytics, réponses aux appels d'offres et phases commerciales.
 
 ## Expertise
