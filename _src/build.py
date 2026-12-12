@@ -171,7 +171,7 @@ page('cas-clients.html',
      'Études de cas et témoignages | Metricmind',
      'Server-side, migration Adobe sur 40 pays, montée en compétences GA4, reporting BigQuery : quelques missions et ce qu’elles ont changé.',
      '/cas-clients',
-     page_head('Cas clients', 'Quelques missions, et ce qu’elles ont changé', 'Quelques missions représentatives, anonymisées, et ce qu’en disent les clients.') +
+     page_head('Cas clients', 'Quelques missions, et ce qu’elles ont changé', 'Des missions concrètes, du diagnostic au pilotage, et ce qu’en disent les clients.') +
      '\n' + cas.replace('\n  <h2 id="cas-title">Ce que mes missions ont changé</h2>\n', '<h2 id="cas-title" class="sr-only">Études de cas</h2>\n') +
      '\n' + S('temoignages') + '\n' +
      cta_band('Une situation <em>similaire ?</em>', 'Parlons-en. 30 minutes suffisent pour savoir ce qui peut être fait.', 'cas_cta'))
