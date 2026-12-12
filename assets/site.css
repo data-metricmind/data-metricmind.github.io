@@ -428,3 +428,16 @@ h1 em,h2 em,.cta-band em{font-style:normal!important;color:var(--blue)}
 .mm-gate-contact{font-size:.85rem!important}
 .mm-gate-contact a{color:#00805F}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Cas clients : en-tête de carte sur mobile et tablette */
+@media(max-width:820px){
+  .cas-head{display:grid;grid-template-columns:1fr auto;grid-template-areas:"meta arrow" "kpi kpi";align-items:start;gap:1rem 1rem;padding:1.4rem 1.25rem}
+  .cas-meta{grid-area:meta;min-width:0}
+  .cas-arrow{grid-area:arrow}
+  .cas-kpi{grid-area:kpi;justify-content:flex-start;gap:1.75rem;padding-top:.9rem;border-top:1px solid var(--border)}
+  .kpi{text-align:left}
+  .kpi strong{font-size:1.35rem}
+  .cas-name{font-size:1.05rem;line-height:1.35}
+  .cas-sector{line-height:1.5}
+  .cas-body{padding-left:1.25rem!important;padding-right:1.25rem!important}
+}
