@@ -528,3 +528,9 @@ nav{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #E5E7EB}
 .ia-band{background:#F3F4F6;border:none}
 footer{background:#fff}
 @media(max-width:700px){#hero .hero-visual{display:none}#hero{padding-bottom:56px}}
+
+/* Pour qui : version courte */
+.pq-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:2rem}
+.pq-item{margin:0;font-size:1.05rem;line-height:1.55;color:var(--ink);border-top:2px solid #1C1C2E;padding-top:1rem}
+.pq-n{display:block;font-family:var(--serif);font-weight:800;font-size:.85rem;color:var(--mint);letter-spacing:.08em;margin-bottom:.5rem}
+@media(max-width:820px){.pq-row{grid-template-columns:1fr;gap:1.5rem}}
