@@ -195,7 +195,7 @@ CAS_LD = '<script type="application/ld+json">\n' + _json.dumps({"@context": "htt
 
 page('cas-clients.html',
      'Études de cas et témoignages | Metricmind',
-     'Treated, Focused (groupe Webcare), groupe bancaire international, iProspect (Dentsu) : server-side, reverse proxy Addingwell, dashboards, CRO, migration Adobe sur 40 pays.',
+     'Treated, Focused (groupe Webcare), groupe bancaire international : server-side, reverse proxy Addingwell, dashboards, CRO, migration Adobe sur 40 pays.',
      '/cas-clients',
      page_head('Cas clients', 'Quelques missions, et ce qu’elles ont changé', 'Des missions concrètes, du diagnostic au pilotage, et ce qu’en disent les clients.') +
      '\n' + cas.replace('\n  <h2 id="cas-title">Ce que mes missions ont changé</h2>\n', '<h2 id="cas-title" class="sr-only">Études de cas</h2>\n') +
