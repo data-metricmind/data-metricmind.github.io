@@ -687,3 +687,5 @@ footer{background:#fff}
   .founder .about-stats{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:599px){.founder .about-stats{grid-template-columns:1fr}}
+
+@media(max-width:480px){#hero .hero-stats strong{font-size:1.5rem}}
