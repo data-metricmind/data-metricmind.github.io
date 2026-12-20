@@ -653,3 +653,5 @@ footer{background:#fff}
 .cs-temo{padding-top:2.5rem}.cs-temo .temo{max-width:760px}
 .cs-more{padding-top:2rem;padding-bottom:1rem}
 .cs-ch .cas-shots{margin-top:1.2rem}
+.et-price{margin:.5rem 0 .8rem;font-size:.9rem;color:var(--ink2)}
+.et-price strong{color:var(--ink);font-weight:700}
