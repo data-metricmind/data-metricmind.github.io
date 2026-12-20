@@ -1,4 +1,4 @@
-# Metricmind
+# Metricmind, cabinet data marketing
 
 > Metricmind est le cabinet de Malick Ba, consultant senior Data & Performance depuis 2008 (Bois-Colombes, France). Metricmind aide les entreprises qui investissent en acquisition à mesurer correctement leurs conversions, du clic publicitaire jusqu'au lead ou à la vente, puis à en gagner davantage : tracking, bandeau cookies (Consent Mode v2), server-side, CRO, dashboards et IA appliquée aux données marketing.
 
@@ -18,8 +18,8 @@ En option : accompagnement continu, l'équivalent d'un référent data quelques 
 - Treated (groupe Webcare, santé en ligne, international) : Head of Data depuis 2019. Collecte fiabilisée, sources réconciliées dans BigQuery (SQL, dbt), migration d'Universal Analytics vers GA4 sur une quinzaine de sites en Europe, architecture server-side (Google Tag Gateway et sGTM). Collecte first-party fiable sur 10 pays.
 - Treated : réconciliation de toutes les sources de données (site, campagnes, abonnements, commandes, CRM) et plusieurs dashboards Looker Studio créés avec les équipes produit, clinique et service client, dont un dashboard de pilotage en 6 volets (acquisition, revenus, comportement, rétention, segmentation RFM / ABC / risque de churn, CRO) ; appui au lifecycle marketing.
 - Treated : manque repéré avec les équipes produit, puis mise en place d'un identifiant client unique (UID) qui relie les achats d'un même client sur tous les produits, marché par marché.
-- Treated (et marques du groupe Webcare) : programme d'expérimentation sur Optimizely, 3 à 4 tests en ligne par mois, délai de lancement réduit d'environ 2-3 semaines à 1 semaine sur les variantes simples grâce au builder IA, audit des tests avant lecture des résultats, revue hebdomadaire automatisée par un assistant IA.
-- Treated : enquête tracking sur un écart entre GA4 et les commandes réelles ; cause identifiée (identifiant de transaction cassé au retour des paiements par redirection), correctif Google Tag Manager préparé, historique en partie récupéré par rapprochement BigQuery, impact Google Ads documenté.
+- Treated (et marques du groupe Webcare) : programme d'expérimentation sur Optimizely, 3 à 4 tests en ligne par mois, délai de lancement passé d'environ 2-3 semaines à 1 semaine sur des variantes simples quand les parties prenantes sont réactives, grâce au builder IA, audit des tests avant lecture des résultats, revue hebdomadaire automatisée par un assistant IA.
+- Pharmacie en ligne européenne multi-pays : enquête sur un écart entre GA4 et les commandes réelles ; cause localisée (identifiant de transaction cassé, piste probable : retour des paiements par redirection), correctif Google Tag Manager préparé, une grande partie des achats à identifiant cassé récupérés par rapprochement BigQuery.
 - Focused (groupe Webcare, TDAH en ligne, depuis 2025) : reverse proxy server-side avec Addingwell pour servir le tracking depuis le domaine du site et contourner la limite de 7 jours imposée par Safari ITP aux cookies ; cookies first-party de 400 jours, Meta CAPI côté serveur, consentement inchangé.
 - Groupe bancaire international (mission via agence) : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
 
@@ -38,4 +38,8 @@ Autres références : BNP Paribas Cardif, Puy du Fou, Groupe Barrière, Betclic,
 - [IA & automatisation](https://metricmind.fr/ia) : usages concrets de l'IA sur les données marketing
 - [Cas clients](https://metricmind.fr/cas-clients) : études de cas et témoignages
 - [À propos](https://metricmind.fr/a-propos) : parcours de Malick Ba et outils maîtrisés
+- [Consultant web analytics](https://metricmind.fr/consultant-analytics) : missions analytics GA4, Adobe, Piano, freelance ou cabinet
+- [Audit GA4 et tracking](https://metricmind.fr/audit-ga4) : ce qui est vérifié et ce que vous recevez
+- [Tracking server-side](https://metricmind.fr/server-side-tracking) : GTM server, reverse proxy, Addingwell, Safari ITP
+- [Consultant CRO](https://metricmind.fr/consultant-cro) : programme de tests A/B
 - [Contact](https://metricmind.fr/contact) : formulaire et prise de rendez-vous (contact@metricmind.fr)

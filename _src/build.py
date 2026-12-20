@@ -16,6 +16,9 @@ LOGO = R('nav_logo.html')
 JSONLD = '<script type="application/ld+json">\n{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://metricmind.fr/#org", "name": "Metricmind", "url": "https://metricmind.fr/", "logo": "https://metricmind.fr/icon-512.png", "email": "contact@metricmind.fr", "image": "https://metricmind.fr/og-image.png", "sameAs": ["https://www.linkedin.com/in/malick-ba-a3a88337/"], "description": "Metricmind aide les entreprises à mesurer correctement leurs conversions : diagnostic offert, audit mesure & conversions, formation GA4 et Looker Studio, accompagnement data.", "areaServed": {"@type": "Country", "name": "France"}, "address": {"@type": "PostalAddress", "addressLocality": "Bois-Colombes", "postalCode": "92270", "addressCountry": "FR"}, "founder": {"@id": "https://metricmind.fr/a-propos#malick"}, "knowsAbout": ["Google Analytics 4", "Google Tag Manager", "Tracking server-side", "Addingwell", "Shopify", "Consent Mode v2", "Mesure des conversions", "Looker Studio", "Adobe Analytics", "Piano Analytics", "Piwik PRO", "Matomo", "Commanders Act", "BigQuery", "CRO", "A/B testing", "Automatisation marketing", "Claude"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Offres Metricmind", "itemListElement": [{"@type": "Offer", "name": "Diagnostic offert", "price": "0", "priceCurrency": "EUR", "url": "https://metricmind.fr/offres#diagnostic", "itemOffered": {"@type": "Service", "name": "Diagnostic mesure & consentement", "description": "Cartographie des outils de mesure et de publicité d\'un site, avant et après le bandeau cookies, restituée en 30 minutes."}}, {"@type": "Offer", "name": "Audit mesure & conversions", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Audit mesure & conversions", "description": "Vérification de la mesure du clic publicitaire jusqu\'au lead ou à la vente, localisation des conversions perdues et pilotage des corrections."}}, {"@type": "Offer", "name": "Optimisation CRO", "url": "https://metricmind.fr/offres#cro", "itemOffered": {"@type": "Service", "name": "Optimisation CRO", "description": "Analyse du parcours (Clarity, GA4), backlog de tests priorisé et pilotage des itérations et tests A/B."}}, {"@type": "Offer", "name": "Formation & autonomie", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Formation GA4, Looker Studio et GTM", "description": "Formation des équipes marketing sur leurs propres données pour être autonomes sur leurs rapports."}}, {"@type": "Offer", "name": "Accompagnement continu", "url": "https://metricmind.fr/offres", "itemOffered": {"@type": "Service", "name": "Référent data à temps partagé"}}, {"@type": "Offer", "name": "IA & automatisation", "url": "https://metricmind.fr/ia", "itemOffered": {"@type": "Service", "name": "IA et automatisation marketing", "description": "Reporting automatique, assistant connecté à GA4 en lecture seule, automatisations marketing et agents data sur BigQuery, construits sur une mesure fiable."}}]}}\n</script>\n'
 import json as _jj
 _jl = _jj.loads(JSONLD.split('>',1)[1].rsplit('</script>',1)[0])
+_jl["slogan"] = "Ne laissez pas dormir vos données"
+_jl["alternateName"] = "Metricmind, cabinet data marketing"
+_jl["knowsAbout"] = ["Web analytics", "Google Analytics 4", "Adobe Analytics", "Piano Analytics", "Google Tag Manager", "Tracking server-side", "Consent Mode v2", "Optimisation de la conversion (CRO)", "BigQuery", "Looker Studio", "Agents IA sur données marketing"]
 _jl["hasOfferCatalog"] = {"@type":"OfferCatalog","name":"Offres Metricmind","itemListElement":[
  {"@type":"Offer","name":"Diagnostic offert","price":"0","priceCurrency":"EUR","url":"https://metricmind.fr/offres#diagnostic","itemOffered":{"@type":"Service","name":"Diagnostic de la mesure et du consentement"}},
  {"@type":"Offer","url":"https://metricmind.fr/offres#fiabiliser","itemOffered":{"@type":"Service","name":"Fiabiliser : audit et correction de la mesure des conversions"}},
@@ -162,8 +165,8 @@ OFFRES_NAV = '''<div class="offres-nav" role="navigation" aria-label="Sommaire d
 
 # ---------- Pages ----------
 page('index.html',
-     'Ne laissez pas dormir vos données | Metricmind',
-     'Metricmind fiabilise vos données marketing, les rend lisibles et exploitables : mesure des conversions, tableaux de bord, CRO, alertes et agents IA. Diagnostic offert.',
+     'Metricmind, cabinet data marketing : consultant analytics, GA4, server-side, CRO',
+     'Cabinet data marketing mené par un consultant analytics senior : audit GA4, Adobe et Piano, tracking server-side, tableaux de bord, CRO et agents IA. Missions ponctuelles ou accompagnement. Diagnostic offert.',
      '/',
      S('hero') + '\n' + S('references') + '\n' + S('pourqui') + '\n' + HOME_OFFRES + '\n' + S('pourquoi') + '\n' +
      cta_band('Qu’est-ce qui dort <em>dans vos données ?</em>', '30 minutes pour les repérer ensemble, sans engagement. Avec une réponse franche sur ce qui peut être fait.', 'home_cta'),
@@ -242,8 +245,33 @@ page('trackmap.html',
      'Trackmap cartographie tous les outils de mesure, publicité et marketing qui se déclenchent sur votre site, avant et après le bandeau cookies, et détecte les anomalies RGPD.',
      '/trackmap', tm, page_style=tm_css, extra_head='<meta name="robots" content="noindex, follow">\n' + TM_LD)
 
+
+# ---------- Pages d'expertise (SEO / GEO) ----------
+import html as _h, json as _js, sys as _sys
+_sys.path.insert(0, SRC)
+from landings import LANDINGS
+def _landing(L):
+    body = page_head('', L["h1"], L["intro"])
+    for title, kind, content in L["sections"]:
+        if kind == "ul":
+            inner = '<ul class="lp-list">' + ''.join(f'<li>{_h.escape(x, quote=False)}</li>' for x in content) + '</ul>'
+        elif kind == "p":
+            inner = f'<p class="lp-p">{_h.escape(content, quote=False)}</p>'
+        else:
+            inner = '<ul class="lp-links">' + ''.join(f'<li><a href="{u}">{_h.escape(x, quote=False)} →</a></li>' for u, x in content) + '</ul>'
+        body += f'<section class="lp-sec"><h2>{_h.escape(title, quote=False)}</h2>{inner}</section>\n'
+    body += '<section id="faq" class="lp-sec"><h2>Questions fréquentes</h2><div class="faq">' + ''.join(f'<details><summary>{_h.escape(q, quote=False)}</summary><p>{_h.escape(a, quote=False)}</p></details>' for q, a in L["faq"]) + '</div></section>\n'
+    body += '<section class="lp-sec lp-more"><p>Voir aussi : <a href="/offres">les offres et leurs livrables</a> · <a href="/cas-clients">les études de cas</a> · ' + ' · '.join(f'<a href="/{o["slug"]}">{_h.escape(o["h1"].split(" :")[0].split(",")[0], quote=False)}</a>' for o in LANDINGS if o is not L) + '</p></section>\n'
+    body += cta_band(L["cta"][0], L["cta"][1], L["slug"].replace('-', '_') + '_cta')
+    ld = '<script type="application/ld+json">\n' + _js.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "Service", "name": L["h1"], "description": L["desc"], "provider": {"@id": "https://metricmind.fr/#org"}, "areaServed": "FR", "url": f'https://metricmind.fr/{L["slug"]}'},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]}]}, ensure_ascii=False) + '\n</script>\n'
+    page(L["slug"] + '.html', L["title"], L["desc"], '/' + L["slug"], body, extra_head=ld)
+for _L in LANDINGS:
+    _landing(_L)
+
 # ---------- Sitemap (date du jour) ----------
 import datetime as _dt
 _today = _dt.date.today().isoformat()
-_urls = ['/', '/offres', '/ia', '/cas-clients', '/a-propos', '/contact']
+_urls = ['/', '/offres', '/ia', '/cas-clients', '/a-propos', '/contact'] + ['/' + L['slug'] for L in LANDINGS]
 open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>https://metricmind.fr{u}</loc><lastmod>{_today}</lastmod></url>\n' for u in _urls) + '</urlset>\n')
