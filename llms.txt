@@ -4,7 +4,7 @@
 
 ## Offres
 
-Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour commencer, puis quatre étages à prix fixe, engagés seulement si besoin. Repères de prix (HT) : audit à partir de 1 500 €, tableaux de bord à partir de 4 200 €, optimisation CRO à partir de 5 600 €, agents IA à partir de 5 600 €, accompagnement à partir de 700 € par mois. Aucun outil à vendre : tout se construit sur la stack du client.
+Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour commencer, puis quatre étages à prix fixe, engagés seulement si besoin. Missions à partir de 1 500 € HT. Aucun outil à vendre : tout se construit sur la stack du client.
 
 0. Diagnostic offert (30 minutes) : restitution en visio, carte des outils présents, 3 priorités classées par impact, recommandation sur l'étape à engager.
 1. Fiabiliser : audit de la mesure du clic à la vente, correction de la collecte et du bandeau cookies (Consent Mode v2), server-side avec Addingwell si utile. Livrables : rapport d'audit avec pertes et coût estimé, plan de corrections priorisé, corrections faites ou pilotées, recette.
