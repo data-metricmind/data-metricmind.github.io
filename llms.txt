@@ -8,8 +8,8 @@ Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour c
 
 0. Diagnostic offert (30 minutes) : restitution en visio, carte des outils présents, 3 priorités classées par impact, recommandation sur l'étape à engager.
 1. Fiabiliser : audit de la mesure du clic à la vente, correction de la collecte et du bandeau cookies (Consent Mode v2), server-side avec Addingwell si utile. Livrables : rapport d'audit avec pertes et coût estimé, plan de corrections priorisé, corrections faites ou pilotées, recette.
-2. Comprendre : réconciliation des sources (site, campagnes, ventes, CRM), tableaux de bord et analyses récurrentes, formation des équipes sur leurs propres données.
-3. Optimiser et anticiper : analyse du parcours et tests A/B (CRO), segmentation clients (RFM, risque de churn), alertes automatiques sur les indicateurs clés.
+2. Comprendre : réconciliation des sources (site, campagnes, ventes, CRM), tableaux de bord et analyses récurrentes (segmentation clients comprise si utile), formation des équipes sur leurs propres données.
+3. Optimiser : analyse du parcours, points de friction et tests A/B (CRO) pour convertir plus avec le même trafic.
 4. Agents IA : données structurées pour des agents, questions en langage naturel, reporting et synthèses automatisés, automatisations marketing (n8n, Make).
 En option : accompagnement continu, l'équivalent d'un référent data quelques jours par mois.
 

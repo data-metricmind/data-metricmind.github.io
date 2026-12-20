@@ -54,11 +54,11 @@ LANDINGS = [
      "Un rapport d'audit : les pertes localisées et leur coût estimé",
      "Un plan de corrections priorisé, avec qui fait quoi",
      "Les corrections, faites directement ou pilotées avec votre agence",
-     "Une recette pour vérifier que tout remonte"]),
+     "Une recette complète de la collecte"]),
    ("Exemple", "links", [("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes")]),
   ],
   "faq": [
-   ("Faut-il donner des accès pour un audit GA4 ?", "Pour le diagnostic offert, non : il porte sur ce que votre site envoie publiquement. Pour l'audit complet, un accès en lecture à GA4, Google Tag Manager et vos plateformes publicitaires est nécessaire."),
+   ("Faut-il donner des accès pour un audit GA4 ?", "Pour le diagnostic offert, non : il porte sur ce que votre site envoie publiquement. Pour l'audit complet, un accès en lecture à votre outil analytics, votre gestionnaire de balises et vos plateformes publicitaires est nécessaire."),
    ("L'audit couvre-t-il Adobe Analytics ou Piano ?", "Oui. La même méthode s'applique à Adobe Analytics, Piano Analytics, Piwik PRO et Matomo."),
    ("Qui fait les corrections ?", "La configuration est corrigée directement. Les développements sur le site sont faits par votre équipe ou votre agence, avec un pilotage et une recette côté Metricmind."),
   ],
