@@ -19,9 +19,9 @@ LANDINGS = [
    ("Les outils couverts", "p", "GA4, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), Google Tag Manager, BigQuery, Looker Studio, Optimizely, Microsoft Clarity. La recommandation part de votre besoin, pas d'un outil à vendre."),
    ("Consultant freelance ou cabinet ?", "p", "Metricmind travaille comme un consultant analytics freelance : un interlocuteur senior unique, en mission courte ou longue, à distance ou sur place. Avec ce qu'apporte un cabinet : une méthode éprouvée, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
    ("Quelques missions réalisées", "links", [
-     ("/cas-clients", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
-     ("/cas-clients", "Migration du tracking vers Adobe Analytics sur 40 pays"),
-     ("/cas-clients", "Reverse proxy server-side avec Addingwell sur un site santé")]),
+     ("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
+     ("/cas-groupe-bancaire", "Migration du tracking vers Adobe Analytics sur 40 pays"),
+     ("/cas-webcare#server-side", "Reverse proxy server-side avec Addingwell sur un site santé")]),
   ],
   "faq": [
    ("Combien de temps dure une mission analytics ?", "Le diagnostic prend 30 minutes. Un audit va de quelques jours à quelques semaines selon le nombre de sites, d'outils et de marchés. Un accompagnement continu se compte en jours par mois."),
@@ -55,7 +55,7 @@ LANDINGS = [
      "Un plan de corrections priorisé, avec qui fait quoi",
      "Les corrections, faites directement ou pilotées avec votre agence",
      "Une recette pour vérifier que tout remonte"]),
-   ("Exemple", "links", [("/cas-clients", "Enquête tracking : trouver pourquoi GA4 perdait des commandes")]),
+   ("Exemple", "links", [("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes")]),
   ],
   "faq": [
    ("Faut-il donner des accès pour un audit GA4 ?", "Pour le diagnostic offert, non : il porte sur ce que votre site envoie publiquement. Pour l'audit complet, un accès en lecture à GA4, Google Tag Manager et vos plateformes publicitaires est nécessaire."),
@@ -82,7 +82,7 @@ LANDINGS = [
      "Meta Conversions API et conversions Google Ads côté serveur",
      "Un consentement inchangé : même bandeau, même Consent Mode, rien avant le choix",
      "Une bascule contrôlée : volumes suivis chaque jour, version de retour arrière prête"]),
-   ("Exemples", "links", [("/cas-clients", "Reverse proxy server-side avec Addingwell : cookies de 400 jours au lieu de 7"), ("/cas-clients", "Architecture server-side (Google Tag Gateway et sGTM) sur 10 pays")]),
+   ("Exemples", "links", [("/cas-webcare#server-side", "Reverse proxy server-side avec Addingwell : cookies de 400 jours au lieu de 7"), ("/cas-webcare#data", "Architecture server-side (Google Tag Gateway et sGTM) sur 10 pays")]),
   ],
   "faq": [
    ("Le server-side contourne-t-il le consentement ?", "Non. Le consentement s'applique de la même façon : rien n'est collecté avant le choix du visiteur, et un refus est respecté côté serveur comme côté navigateur."),
@@ -109,7 +109,7 @@ LANDINGS = [
      "Un rythme de tests régulier, sans trou entre deux tests",
      "Un bilan clair à chaque test : gagnant, perdant, neutre ou non concluant",
      "Des apprentissages réutilisés d'un test à l'autre"]),
-   ("Exemple", "links", [("/cas-clients", "Programme d'expérimentation : 3 à 4 tests par mois, lancement en 1 semaine environ sur les variantes simples")]),
+   ("Exemple", "links", [("/cas-webcare#experimentation", "Programme d'expérimentation : 3 à 4 tests par mois, lancement en 1 semaine environ sur les variantes simples")]),
   ],
   "faq": [
    ("Faut-il beaucoup de trafic pour faire du CRO ?", "Pour des tests A/B statistiquement solides, oui. Avec moins de trafic, on travaille par itérations mesurées et tests utilisateurs."),

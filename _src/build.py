@@ -2,7 +2,7 @@
 """Génère les pages du site metricmind.fr à partir des fragments de _src/.
 Usage : python3 _src/build.py  (depuis la racine du repo)
 Le dossier _src/ est ignoré par GitHub Pages (préfixe _)."""
-import os, re
+import os, sys, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
@@ -184,25 +184,54 @@ page('offres.html',
      extra_head=FAQ_LD)
 
 
-# ---------- Données structurées des cas clients ----------
+# ---------- Études de cas : une page par client ----------
 import json as _json, html as _html
-_cas_src = open(os.path.join(SRC, 'sections', 'cas.html'), encoding='utf-8').read()
-_items = []
-for _blk in _cas_src.split('<div class="cas-card"')[1:]:
-    _sec = re.search(r'cas-sector">(.*?)<', _blk, re.S); _nm = re.search(r'cas-name">(.*?)<', _blk, re.S); _bd = re.search(r'<p>(.*?)</p>', _blk, re.S)
-    if not (_sec and _nm and _bd): continue
-    _items.append({"@type": "CreativeWork", "name": _html.unescape(_nm.group(1).strip()), "about": _html.unescape(_sec.group(1).strip()),
-                   "description": _html.unescape(re.sub('<[^>]+>', '', _bd.group(1)).strip()), "author": {"@id": "https://metricmind.fr/#org"}})
+sys.path.insert(0, SRC)
+from cases import CASES
+def _strip(x): return _html.unescape(re.sub('<[^>]+>', '', x))
+def _ul(xs): return '<ul class="cas-list">' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
+def _chapter(ch):
+    h = f'<article class="cs-ch" id="{ch["id"]}"><p class="cs-brand">{ch["brand"]}</p><h2>{ch["title"]}</h2>'
+    h += f'<p class="cas-sec">Contexte</p><p class="cs-p">{ch["contexte"]}</p>'
+    if ch.get("besoin"): h += '<p class="cas-sec">Besoin</p>' + _ul(ch["besoin"])
+    h += '<p class="cas-sec">Ce qui a été fait</p>' + _ul(ch["actions"])
+    h += '<p class="cas-sec">Résultats</p>' + _ul(ch["resultats"])
+    h += ch.get("extra", "")
+    h += '<div class="cas-tags">' + ''.join(f'<span class="cas-tag">{x}</span>' for x in ch["tags"]) + '</div></article>\n'
+    return h
+def _kpis(c): return '<div class="cs-kpis">' + ''.join(f'<div class="kpi"><strong>{a}</strong><span>{b}</span></div>' for a, b in c["kpis"]) + '</div>'
+for c in CASES:
+    body = f'<section class="page-head cs-head"><p class="cs-sector">{c["client"]} · {c["sector"]}</p><h1>{c["h1"]}</h1><p>{c["summary"]}</p>{_kpis(c)}</section>\n'
+    if len(c["chapters"]) > 1:
+        body += '<div class="cs-toc" role="navigation" aria-label="Missions"><p class="cas-sec">Les missions</p><ol>' + ''.join(f'<li><a href="#{ch["id"]}">{ch["title"]}</a></li>' for ch in c["chapters"]) + '</ol></div>\n'
+    body += '<section class="cs-body">' + ''.join(_chapter(ch) for ch in c["chapters"]) + '</section>\n'
+    if c["temo"]:
+        q, n, r = c["temo"]
+        body += f'<section class="cs-temo"><div class="temo"><div class="temo-mark" aria-hidden="true">“</div><p class="temo-q">"{q}"</p><div class="temo-a"><div class="temo-av" aria-hidden="true">{n[0]}</div><div><div class="temo-name">{n}</div><div class="temo-role">{r}</div></div></div></div></section>\n'
+    others = [o for o in CASES if o is not c]
+    body += '<section class="cs-more"><p class="cas-sec">Autres études de cas</p><ul class="lp-links">' + ''.join(f'<li><a href="/{o["slug"]}">{o["client"]} : {o["teaser"]} →</a></li>' for o in others) + '<li><a href="/cas-clients">Toutes les études de cas →</a></li></ul></section>\n'
+    body += cta_band('Une situation <em>similaire ?</em>', 'Parlons-en. 30 minutes suffisent pour savoir ce qui peut être fait.', c["slug"].replace('-', '_') + '_cta')
+    ld = '<script type="application/ld+json">\n' + _json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": c["h1"], "description": c["desc"],
+          "author": {"@id": "https://metricmind.fr/a-propos#malick"}, "publisher": {"@id": "https://metricmind.fr/#org"}, "about": {"@type": "Organization", "name": c["client"]},
+          "articleSection": "Études de cas", "hasPart": [{"@type": "CreativeWork", "name": _strip(ch["title"]), "description": _strip(ch["contexte"])} for ch in c["chapters"]]}, ensure_ascii=False) + '\n</script>\n'
+    page(c["slug"] + '.html', c["title"], c["desc"], '/' + c["slug"], body, extra_head=ld)
+
+_cards = '<section id="cas" aria-labelledby="cas-title"><h2 id="cas-title" class="sr-only">Études de cas</h2><div class="cs-grid">'
+for c in CASES:
+    _cards += f'<a class="cs-card" href="/{c["slug"]}"><p class="cs-sector">{c["client"]} · {c["brands"]}</p><p class="cs-name">{(lambda x: x[0].upper()+x[1:])(c["h1"].split(" : ", 1)[-1])}</p><p class="cs-sum">{c["summary"]}</p>{_kpis(c)}'
+    if len(c["chapters"]) > 1:
+        _cards += '<ul class="cs-chs">' + ''.join(f'<li>{_strip(ch["title"]).split(" : ")[0]}</li>' for ch in c["chapters"]) + '</ul>'
+    _cards += '<span class="cas-cta-link">Lire l\'étude de cas →</span></a>'
+_cards += '</div></section>\n'
 CAS_LD = '<script type="application/ld+json">\n' + _json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": "Études de cas Metricmind",
-          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": it} for i, it in enumerate(_items)]}, ensure_ascii=False) + '\n</script>\n'
+          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'https://metricmind.fr/{c["slug"]}', "name": c["h1"]} for i, c in enumerate(CASES)]}, ensure_ascii=False) + '\n</script>\n'
 
 page('cas-clients.html',
      'Études de cas et témoignages | Metricmind',
-     'Treated, Focused (groupe Webcare), groupe bancaire international : server-side, reverse proxy Addingwell, dashboards, CRO, migration Adobe sur 40 pays.',
+     'Études de cas : groupe Webcare (Treated, Focused), Hoopzi, groupe bancaire international. Tracking, server-side avec Addingwell, tableaux de bord, CRO, migration Adobe sur 40 pays.',
      '/cas-clients',
-     page_head('Cas clients', 'Quelques missions, et ce qu’elles ont changé', 'Des missions concrètes, du diagnostic au pilotage, et ce qu’en disent les clients.') +
-     '\n' + cas.replace('\n  <h2 id="cas-title">Ce que mes missions ont changé</h2>\n', '<h2 id="cas-title" class="sr-only">Études de cas</h2>\n') +
-     '\n' + S('temoignages') + '\n' +
+     page_head('Cas clients', 'Études de cas', 'Une étude par client : le contexte, le besoin, ce qui a été fait et les résultats, mission par mission.') +
+     '\n' + _cards + '\n' + S('temoignages') + '\n' +
      cta_band('Une situation <em>similaire ?</em>', 'Parlons-en. 30 minutes suffisent pour savoir ce qui peut être fait.', 'cas_cta'),
      extra_head=CAS_LD)
 
@@ -273,5 +302,5 @@ for _L in LANDINGS:
 # ---------- Sitemap (date du jour) ----------
 import datetime as _dt
 _today = _dt.date.today().isoformat()
-_urls = ['/', '/offres', '/ia', '/cas-clients', '/a-propos', '/contact'] + ['/' + L['slug'] for L in LANDINGS]
+_urls = ['/', '/offres', '/ia', '/cas-clients', '/a-propos', '/contact'] + ['/' + c['slug'] for c in CASES] + ['/' + L['slug'] for L in LANDINGS]
 open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>https://metricmind.fr{u}</loc><lastmod>{_today}</lastmod></url>\n' for u in _urls) + '</urlset>\n')

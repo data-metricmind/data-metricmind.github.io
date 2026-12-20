@@ -15,13 +15,9 @@ En option : accompagnement continu, l'équivalent d'un référent data quelques 
 
 ## Études de cas
 
-- Treated (groupe Webcare, santé en ligne, international) : Head of Data depuis 2019. Collecte fiabilisée, sources réconciliées dans BigQuery (SQL, dbt), migration d'Universal Analytics vers GA4 sur une quinzaine de sites en Europe, architecture server-side (Google Tag Gateway et sGTM). Collecte first-party fiable sur 10 pays.
-- Treated : réconciliation de toutes les sources de données (site, campagnes, abonnements, commandes, CRM) et plusieurs dashboards Looker Studio créés avec les équipes produit, clinique et service client, dont un dashboard de pilotage en 6 volets (acquisition, revenus, comportement, rétention, segmentation RFM / ABC / risque de churn, CRO) ; appui au lifecycle marketing.
-- Treated : manque repéré avec les équipes produit, puis mise en place d'un identifiant client unique (UID) qui relie les achats d'un même client sur tous les produits, marché par marché.
-- Pharmacie en ligne européenne multi-pays et marques de son groupe : programme d'expérimentation sur Optimizely, 3 à 4 tests en ligne par mois, délai de lancement passé d'environ 2-3 semaines à 1 semaine sur des variantes simples quand les parties prenantes sont réactives, grâce au builder IA, audit des tests avant lecture des résultats, revue hebdomadaire automatisée par un assistant IA.
-- Pharmacie en ligne européenne multi-pays : enquête sur un écart entre GA4 et les commandes réelles ; cause identifiée (identifiant de transaction cassé), correctif Google Tag Manager en production, 68 % des achats à identifiant cassé récupérés par rapprochement BigQuery.
-- Focused (groupe Webcare, TDAH en ligne, depuis 2025) : reverse proxy server-side avec Addingwell pour servir le tracking depuis le domaine du site et contourner la limite de 7 jours imposée par Safari ITP aux cookies ; cookies first-party de 400 jours, Meta CAPI côté serveur, consentement inchangé.
-- Groupe bancaire international (mission via agence) : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
+- [Groupe Webcare (Treated, Focused)](https://metricmind.fr/cas-webcare) : depuis 2019, santé en ligne dans 10 pays. Stack data dans BigQuery et dbt, migration GA4 sur une quinzaine de sites, server-side (Google Tag Gateway, sGTM) ; enquête tracking sur un écart GA4 / commandes réelles (correctif en production, 68 % des achats à identifiant cassé récupérés) ; reverse proxy server-side avec Addingwell sur Focused (cookies de 400 jours au lieu de 7 sur Safari) ; tableaux de bord Looker Studio avec les équipes produit, clinique et service client ; identifiant client unique ; programme d'expérimentation de 3 à 4 tests par mois.
+- [Hoopzi](https://metricmind.fr/cas-hoopzi) : e-commerce de luminaires vendu dans plusieurs pays. Tableau de bord Looker Studio commun à tous les prestataires (SEO, SEA), fiabilisation des données, optimisation des pages collections, accompagnement du fondateur.
+- [Groupe bancaire international](https://metricmind.fr/cas-groupe-bancaire) (mission via agence) : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
 
 ## Expertise
 

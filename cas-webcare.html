@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cas client Webcare (Treated, Focused) : data, tracking, server-side, CRO | Metricmind</title>
+<meta name="description" content="Depuis 2019 auprès du groupe Webcare : stack data dans BigQuery, migration GA4, server-side avec Addingwell, enquête tracking, tableaux de bord, identifiant client unique et programme d'expérimentation.">
+<link rel="canonical" href="https://metricmind.fr/cas-webcare">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Metricmind">
+<meta property="og:url" content="https://metricmind.fr/cas-webcare">
+<meta property="og:title" content="Cas client Webcare (Treated, Focused) : data, tracking, server-side, CRO | Metricmind">
+<meta property="og:description" content="Depuis 2019 auprès du groupe Webcare : stack data dans BigQuery, migration GA4, server-side avec Addingwell, enquête tracking, tableaux de bord, identifiant client unique et programme d'expérimentation.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://metricmind.fr/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Metricmind : ne laissez pas dormir vos données.">
+<meta name="twitter:image" content="https://metricmind.fr/og-image.png">
+<style>html.mm-locked body>*:not(#mm-gate){visibility:hidden}</style>
+<script>try{if(localStorage.getItem('mm_access')!=='4380859c')document.documentElement.classList.add('mm-locked')}catch(e){document.documentElement.classList.add('mm-locked')}</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Groupe Webcare : construire et faire vivre la data d'un groupe de santé en ligne", "description": "Depuis 2019 auprès du groupe Webcare : stack data dans BigQuery, migration GA4, server-side avec Addingwell, enquête tracking, tableaux de bord, identifiant client unique et programme d'expérimentation.", "author": {"@id": "https://metricmind.fr/a-propos#malick"}, "publisher": {"@id": "https://metricmind.fr/#org"}, "about": {"@type": "Organization", "name": "Groupe Webcare"}, "articleSection": "Études de cas", "hasPart": [{"@type": "CreativeWork", "name": "Bâtir la data et la mesure d'un groupe présent dans 10 pays", "description": "En 2019, pas d'équipe data : Google Analytics 360, le CRM et les campagnes étaient là, mais tout passait par des Google Sheets croisés à la main."}, {"@type": "CreativeWork", "name": "Enquête tracking : trouver pourquoi GA4 perdait des commandes, et corriger", "description": "GA4 sert à piloter l'acquisition et alimente les conversions Google Ads. En comparant GA4 avec les commandes réelles du back-office, un écart important est apparu, sur Treated comme sur Focused."}, {"@type": "CreativeWork", "name": "Reverse proxy server-side avec Addingwell : ne plus perdre Safari au bout de 7 jours", "description": "Sur Safari, majoritaire sur mobile, ITP limite à 7 jours les cookies posés par un serveur dont l'IP ne correspond pas à celle du site. Le GTM server-side tournait sur un sous-domaine hébergé ailleurs : l'identifiant GA4, les cookies Meta et le clic Google Ads expiraient au bout d'une semaine. Un visiteur qui revenait passait pour un nouveau, et un clic n'était plus relié à un achat dix jours plus tard."}, {"@type": "CreativeWork", "name": "Tableaux de bord et données client : acquisition, abonnements, rétention", "description": "Les équipes avaient la donnée, mais pas de vue commune. Point de départ : un tableau de bord répond à une question, pas à toutes."}, {"@type": "CreativeWork", "name": "Repérer un manque, proposer la solution : un identifiant client unique", "description": "En travaillant avec les équipes produit, un manque est apparu : un même client pouvait acheter plusieurs produits sans qu'on puisse relier ses achats entre eux, marché par marché."}, {"@type": "CreativeWork", "name": "Programme d'expérimentation : des tests qui servent à décider", "description": "Les tests A/B passaient par Optimizely, mais les résultats étaient difficiles à suivre et pas toujours fiables. Chaque variante passait par l'équipe de développement, ce qui ralentissait chaque lancement."}]}
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  var saved=null;
+  try{var m=document.cookie.match(/(?:^|; )mm_consent=([^;]+)/);if(m)saved=JSON.parse(decodeURIComponent(m[1]));}catch(e){saved=null;}
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+  gtag('set','ads_data_redaction',true);
+  if(saved&&typeof saved.a==='boolean'){
+    var mk=saved.m?'granted':'denied';
+    gtag('consent','update',{analytics_storage:saved.a?'granted':'denied',ad_storage:mk,ad_user_data:mk,ad_personalization:mk});
+  }
+  window.mmConsentSaved=saved;
+})();
+</script>
+<script>
+(function(w,d,s,l,i){if(!/^GTM-[A-Z0-9]+$/.test(i)||i==='GTM-XXXXXXX')return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo" aria-label="Accueil Metricmind">
+    <svg width="176" height="32" viewBox="0 0 176 32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Metricmind">
+      <defs>
+        <linearGradient id="mlg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#00A882"/>
+          <stop offset="100%" stop-color="#00805F"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(16,16)">
+        <g transform="rotate(0)"><circle cx="-3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="-3.5" y1="-12" x2="-.4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="3.5" y1="-12" x2=".4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/></g>
+        <g transform="rotate(60)"><circle cx="-3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="-3.5" y1="-12" x2="-.4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="3.5" y1="-12" x2=".4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/></g>
+        <g transform="rotate(120)"><circle cx="-3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="-3.5" y1="-12" x2="-.4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="3.5" y1="-12" x2=".4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/></g>
+        <g transform="rotate(180)"><circle cx="-3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="-3.5" y1="-12" x2="-.4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="3.5" y1="-12" x2=".4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/></g>
+        <g transform="rotate(240)"><circle cx="-3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="-3.5" y1="-12" x2="-.4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="3.5" y1="-12" x2=".4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/></g>
+        <g transform="rotate(300)"><circle cx="-3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="-3.5" y1="-12" x2="-.4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="-12" r="1.6" fill="url(#mlg)"/><line x1="3.5" y1="-12" x2=".4" y2="-6.5" stroke="url(#mlg)" stroke-width="2" stroke-linecap="round"/></g>
+      </g>
+      <line x1="38" y1="7" x2="38" y2="25" stroke="#D6D3CA" stroke-width="1"/>
+      <text x="46" y="21" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#1C1C2E">METRICMIND</text>
+    </svg>
+    <span class="nav-desc">Cabinet data marketing</span>
+  </a>
+
+  <button class="nav-burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="nav-links" aria-label="Navigation principale">
+    <li><a href="/offres">Offres</a></li>
+    <li><a href="/ia">IA & automatisation</a></li>
+    <li><a href="/cas-clients">Cas clients</a></li>
+    <li><a href="/a-propos">À propos</a></li>
+    <li><a href="/contact" class="nav-cta">Parlons-en</a></li>
+  </ul>
+</nav>
+
+<section class="page-head cs-head"><p class="cs-sector">Groupe Webcare · Santé en ligne · International</p><h1>Groupe Webcare : construire et faire vivre la data d'un groupe de santé en ligne</h1><p>Depuis 2019 : la data, la mesure et l'expérimentation de Treated, pharmacie en ligne présente dans 10 pays, puis de Focused, clinique TDAH en ligne.</p><div class="cs-kpis"><div class="kpi"><strong>10 pays</strong><span>collecte server-side</span></div><div class="kpi"><strong>3-4</strong><span>tests en ligne par mois</span></div></div></section>
+<div class="cs-toc" role="navigation" aria-label="Missions"><p class="cas-sec">Les missions</p><ol><li><a href="#data">Bâtir la data et la mesure d'un groupe présent dans 10 pays</a></li><li><a href="#tracking">Enquête tracking : trouver pourquoi GA4 perdait des commandes, et corriger</a></li><li><a href="#server-side">Reverse proxy server-side avec Addingwell : ne plus perdre Safari au bout de 7 jours</a></li><li><a href="#dashboards">Tableaux de bord et données client : acquisition, abonnements, rétention</a></li><li><a href="#uid">Repérer un manque, proposer la solution : un identifiant client unique</a></li><li><a href="#experimentation">Programme d'expérimentation : des tests qui servent à décider</a></li></ol></div>
+<section class="cs-body"><article class="cs-ch" id="data"><p class="cs-brand">Treated</p><h2>Bâtir la data et la mesure d'un groupe présent dans 10 pays</h2><p class="cas-sec">Contexte</p><p class="cs-p">En 2019, pas d'équipe data : Google Analytics 360, le CRM et les campagnes étaient là, mais tout passait par des Google Sheets croisés à la main.</p><p class="cas-sec">Ce qui a été fait</p><ul class="cas-list"><li>Fiabiliser la collecte sur l'ensemble des sites</li><li>Réconcilier les sources dans BigQuery (SQL, dbt)</li><li>Migrer d'Universal Analytics vers GA4 dès 2022, sur une quinzaine de sites en Europe, dont une nouvelle marque en lancement</li><li>Passer à une architecture server-side (Google Tag Gateway et sGTM)</li></ul><p class="cas-sec">Résultats</p><ul class="cas-list"><li>Une collecte first-party fiable sur les 10 pays</li><li>Une culture data installée : un chef de projet finit par signaler de lui-même un tracking oublié sur une mise en production</li></ul><div class="cas-tags"><span class="cas-tag">BigQuery</span><span class="cas-tag">dbt</span><span class="cas-tag">Migration GA4</span><span class="cas-tag">Server-side</span><span class="cas-tag">Multi-pays</span></div></article>
+<article class="cs-ch" id="tracking"><p class="cs-brand">Treated et Focused</p><h2>Enquête tracking : trouver pourquoi GA4 perdait des commandes, et corriger</h2><p class="cas-sec">Contexte</p><p class="cs-p">GA4 sert à piloter l'acquisition et alimente les conversions Google Ads. En comparant GA4 avec les commandes réelles du back-office, un écart important est apparu, sur Treated comme sur Focused.</p><p class="cas-sec">Besoin</p><ul class="cas-list"><li>Savoir si l'écart vient d'un incident ponctuel ou d'un défaut de tracking</li><li>Trouver la cause et la corriger sans casser l'existant</li><li>Mesurer l'impact sur le reporting et sur Google Ads</li></ul><p class="cas-sec">Ce qui a été fait</p><ul class="cas-list"><li><strong>Mesurer l'écart :</strong> comparaison semaine par semaine entre GA4 et les commandes réelles. L'écart était stable : un défaut de tracking, pas un incident.</li><li><strong>Localiser la cause :</strong> une partie des événements d'achat avait un identifiant de transaction cassé, l'indicatif pays manquant au moment de l'achat. Piste la plus probable : le retour des paiements par redirection (iDEAL, PayPal).</li><li><strong>Corriger :</strong> un correctif Google Tag Manager avec une valeur de secours, testé et validé par l'équipe avant publication. Il est en production.</li><li><strong>Récupérer les données passées :</strong> un rapprochement dans BigQuery a permis de récupérer sans ambiguïté 68 % des achats à identifiant cassé.</li><li><strong>Expliquer l'impact :</strong> un brief pour l'équipe Analytics sur les conséquences pour le reporting et Google Ads, avec les tests d'investigation classés par priorité.</li></ul><p class="cas-sec">Résultats</p><ul class="cas-list"><li>Une première cause identifiée et corrigée</li><li>68 % des achats à identifiant cassé rapprochés et récupérés dans les données</li><li>Des risques Google Ads mis en lumière, dont des conversions manquantes</li></ul><div class="cas-tags"><span class="cas-tag">GA4</span><span class="cas-tag">Google Tag Manager</span><span class="cas-tag">BigQuery</span><span class="cas-tag">Google Ads</span></div></article>
+<article class="cs-ch" id="server-side"><p class="cs-brand">Focused, depuis 2025</p><h2>Reverse proxy server-side avec Addingwell : ne plus perdre Safari au bout de 7 jours</h2><p class="cas-sec">Contexte</p><p class="cs-p">Sur Safari, majoritaire sur mobile, ITP limite à 7 jours les cookies posés par un serveur dont l'IP ne correspond pas à celle du site. Le GTM server-side tournait sur un sous-domaine hébergé ailleurs : l'identifiant GA4, les cookies Meta et le clic Google Ads expiraient au bout d'une semaine. Un visiteur qui revenait passait pour un nouveau, et un clic n'était plus relié à un achat dix jours plus tard.</p><p class="cas-sec">Ce qui a été fait</p><ul class="cas-list"><li>Servir le tracking depuis le domaine du site, via un reverse proxy (Azure Front Door) vers le conteneur server-side hébergé chez <a href="https://www.addingwell.com/" target="_blank" rel="noopener">Addingwell</a></li><li>Faire passer le snippet GTM et les hits GA4 par le domaine du site</li><li>Poser les cookies Meta côté serveur avec Meta CAPI, sans pixel navigateur</li><li>Contrôler les volumes chaque jour dans BigQuery pendant la bascule, avec une version de retour arrière prête dans GTM</li></ul><p class="cas-sec">Résultats</p><ul class="cas-list"><li>Des cookies first-party de 400 jours au lieu de 7</li><li>Un consentement inchangé : même bandeau, même Consent Mode, rien avant le choix</li><li>Des effets sur l'attribution qui se lisent sur plusieurs semaines</li></ul><div class="cas-tags"><span class="cas-tag">Server-side</span><span class="cas-tag">Addingwell</span><span class="cas-tag">Reverse proxy</span><span class="cas-tag">Safari ITP</span><span class="cas-tag">Meta CAPI</span></div></article>
+<article class="cs-ch" id="dashboards"><p class="cs-brand">Treated</p><h2>Tableaux de bord et données client : acquisition, abonnements, rétention</h2><p class="cas-sec">Contexte</p><p class="cs-p">Les équipes avaient la donnée, mais pas de vue commune. Point de départ : un tableau de bord répond à une question, pas à toutes.</p><p class="cas-sec">Ce qui a été fait</p><ul class="cas-list"><li>Réconcilier toutes les sources : site, campagnes, abonnements, commandes, CRM</li><li>Recueillir les besoins des équipes produit, clinique et service client</li><li>Créer avec elles plusieurs tableaux de bord Looker Studio, dont un tableau de pilotage en 6 volets : acquisition, revenus et marge, comportement, rétention, segmentation (RFM, ABC, risque de churn) et CRO</li><li>Appuyer le lifecycle marketing avec de la segmentation et des recommandations</li><li>Mettre en place un agent conversationnel pour interroger les données en langage naturel</li></ul><p class="cas-sec">Résultats</p><ul class="cas-list"><li>Toute la chaîne visible, du clic à la commande expédiée</li><li>Un expert SEA qui pilotait au ROAS découvre la part des transactions réellement validées : « je n'avais jamais eu ce niveau de détail »</li></ul><div class="cas-shots">
+          <img src="/assets/cas/treated-abonnements.webp" alt="Dashboard Treated, vue évolution des abonnements (données floutées)" loading="lazy" width="1094" height="893">
+          <img src="/assets/cas/treated-traffic.webp" alt="Dashboard Treated, vue acquisition et trafic par marché (données floutées)" loading="lazy" width="1094" height="800">
+          <img src="/assets/cas/treated-rfm.webp" alt="Dashboard Treated, vue segmentation RFM (données floutées)" loading="lazy" width="1093" height="957">
+        </div>
+        <p class="cas-note">Visuels d’illustration, anonymisés et floutés : aucune donnée réelle n’est lisible, les éléments visibles ne sont pas représentatifs de l’activité du client.</p><div class="cas-tags"><span class="cas-tag">Looker Studio</span><span class="cas-tag">BigQuery</span><span class="cas-tag">Segmentation RFM</span><span class="cas-tag">Lifecycle</span><span class="cas-tag">Agent IA</span></div></article>
+<article class="cs-ch" id="uid"><p class="cs-brand">Treated</p><h2>Repérer un manque, proposer la solution : un identifiant client unique</h2><p class="cas-sec">Contexte</p><p class="cs-p">En travaillant avec les équipes produit, un manque est apparu : un même client pouvait acheter plusieurs produits sans qu'on puisse relier ses achats entre eux, marché par marché.</p><p class="cas-sec">Ce qui a été fait</p><ul class="cas-list"><li>Formaliser le problème avec les équipes produit</li><li>Proposer un identifiant client unique (UID)</li><li>Le mettre en place avec les équipes concernées</li></ul><p class="cas-sec">Résultats</p><ul class="cas-list"><li>Chaque client suivi sur l'ensemble de ses produits</li><li>Des analyses de rétention, de lifecycle et de segmentation possibles au niveau du client, plutôt que de la commande</li></ul><div class="cas-tags"><span class="cas-tag">UID</span><span class="cas-tag">Modèle de données</span><span class="cas-tag">Équipes produit</span></div></article>
+<article class="cs-ch" id="experimentation"><p class="cs-brand">Treated et les marques du groupe</p><h2>Programme d'expérimentation : des tests qui servent à décider</h2><p class="cas-sec">Contexte</p><p class="cs-p">Les tests A/B passaient par Optimizely, mais les résultats étaient difficiles à suivre et pas toujours fiables. Chaque variante passait par l'équipe de développement, ce qui ralentissait chaque lancement.</p><p class="cas-sec">Besoin</p><ul class="cas-list"><li>Des résultats fiables avant toute décision</li><li>Une vue claire et régulière des tests en cours pour le marketing et le produit</li><li>Un rythme de tests soutenu, sans trou entre deux tests</li><li>Moins de délai entre l'idée et la mise en ligne</li><li>Garder la maîtrise des idées de tests, quel que soit l'outil</li></ul><p class="cas-sec">Ce qui a été fait</p><ul class="cas-list"><li><strong>Un rythme régulier :</strong> 3 à 4 tests en ligne par mois sur les différentes marques, et deux tests toujours prêts en réserve pour enchaîner sans interruption.</li><li><strong>Un lancement plus rapide grâce à l'IA :</strong> le HTML des variantes simples est produit avec le builder IA d'Optimizely, puis validé et ajusté par le développeur.</li><li><strong>Un audit des tests avant lecture des résultats :</strong> sur un test de prix, une répartition du trafic déséquilibrée, une redirection cassée et une attribution faussée ont été repérées. Le test a été arrêté sur recommandation, plutôt que d'en tirer de fausses conclusions.</li><li><strong>Des tests qui révèlent ce que veulent les clients :</strong> sur Focused, un message centré sur le résultat (délai et prix) a battu un message centré sur la marque. Le prix et la rapidité sont apparus comme les deux freins principaux, et la variante gagnante est devenue la base des tests suivants.</li><li><strong>Une revue hebdomadaire automatisée :</strong> Optimizely est connecté à un assistant IA qui produit chaque semaine un point sur les tests en cours, avec un verdict clair, le lift, le niveau de confiance et l'impact estimé sur le revenu annuel.</li><li><strong>Une stratégie outil indépendante :</strong> évaluation du remplacement d'Optimizely sur le prix, la pérennité de l'éditeur et la connexion à l'IA. Les idées de tests restent dans la plateforme interne.</li></ul><p class="cas-sec">Résultats</p><ul class="cas-list"><li>3 à 4 tests en ligne par mois, et deux tests toujours prêts en réserve</li><li>Un délai de lancement passé d'environ 2 à 3 semaines à 1 semaine sur des variantes simples, quand toutes les parties prenantes sont réactives</li><li>Des décisions prises sur des résultats vérifiés, et des apprentissages réutilisés d'un test à l'autre</li></ul><div class="cas-tags"><span class="cas-tag">CRO</span><span class="cas-tag">Optimizely</span><span class="cas-tag">Tests A/B</span><span class="cas-tag">IA</span></div></article>
+</section>
+<section class="cs-more"><p class="cas-sec">Autres études de cas</p><ul class="lp-links"><li><a href="/cas-hoopzi">Hoopzi : piloter un e-commerce et ses prestataires →</a></li><li><a href="/cas-groupe-bancaire">Groupe bancaire international : migration Adobe Analytics sur 40 pays →</a></li><li><a href="/cas-clients">Toutes les études de cas →</a></li></ul></section>
+<section class="cta-band">
+  <h2>Une situation <em>similaire ?</em></h2>
+  <p>Parlons-en. 30 minutes suffisent pour savoir ce qui peut être fait.</p>
+  <div class="actions">
+    <a href="/contact" class="btn-p" data-lead="cas_webcare_cta">Parlons de votre situation →</a>
+    <a href="/contact?sujet=Diagnostic" class="btn-g" data-lead="cas_webcare_cta_diagnostic">Demander mon diagnostic offert</a>
+  </div>
+</section>
+
+<a href="/contact" class="float-cta" aria-label="Prendre contact">Parlons-en →</a>
+<footer>
+  <span class="f-logo">
+    <svg width="120" height="22" viewBox="0 0 120 22" xmlns="http://www.w3.org/2000/svg" aria-label="Metricmind">
+      <defs><linearGradient id="flg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00A882"/><stop offset="100%" stop-color="#00805F"/></linearGradient></defs>
+      <g transform="translate(11,11)">
+        <g transform="rotate(0)"><circle cx="-2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="-2.5" y1="-8.5" x2="-.3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="2.5" y1="-8.5" x2=".3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/></g>
+        <g transform="rotate(60)"><circle cx="-2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="-2.5" y1="-8.5" x2="-.3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="2.5" y1="-8.5" x2=".3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/></g>
+        <g transform="rotate(120)"><circle cx="-2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="-2.5" y1="-8.5" x2="-.3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="2.5" y1="-8.5" x2=".3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/></g>
+        <g transform="rotate(180)"><circle cx="-2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="-2.5" y1="-8.5" x2="-.3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="2.5" y1="-8.5" x2=".3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/></g>
+        <g transform="rotate(240)"><circle cx="-2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="-2.5" y1="-8.5" x2="-.3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="2.5" y1="-8.5" x2=".3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/></g>
+        <g transform="rotate(300)"><circle cx="-2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="-2.5" y1="-8.5" x2="-.3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.5" cy="-8.5" r="1.1" fill="url(#flg)"/><line x1="2.5" y1="-8.5" x2=".3" y2="-4.5" stroke="url(#flg)" stroke-width="1.4" stroke-linecap="round"/></g>
+      </g>
+      <line x1="26" y1="5" x2="26" y2="17" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+      <text x="32" y="15" font-family="-apple-system,sans-serif" font-size="8.5" font-weight="700" letter-spacing="2" fill="#1C1C2E">METRICMIND</text>
+    </svg>
+  </span>
+  <span>© <span id="year">2026</span> Metricmind. Tous droits réservés.</span>
+  <span class="footer-links">
+    <a href="/offres">Offres</a>
+    <a href="/consultant-analytics">Consultant analytics</a>
+    <a href="/audit-ga4">Audit GA4</a>
+    <a href="/server-side-tracking">Server-side</a>
+    <a href="/consultant-cro">CRO</a>
+    <a href="/mentions-legales">Mentions légales</a>
+    <button type="button" data-cc-open>Gérer les cookies</button>
+    <a href="mailto:contact@metricmind.fr">contact@metricmind.fr</a>
+    <a href="https://www.linkedin.com/in/malick-ba-a3a88337/" target="_blank" rel="noopener" data-contact="linkedin" class="footer-li"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.4V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.96 0-2.26 1.53-2.26 3.1V21H9z"/></svg> LinkedIn</a>
+  </span>
+</footer>
+
+<script src="/assets/site.js"></script>
+<script src="/cc.js"></script>
+</body>
+</html>

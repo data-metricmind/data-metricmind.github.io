@@ -626,3 +626,30 @@ footer{background:#fff}
 @media(max-width:1100px){.nav-desc{display:none}}
 .et-tools a{color:var(--blue)}
 .nav-logo,.nav-logo:hover{text-decoration:none}.nav-logo .nav-desc{text-decoration:none}
+
+/* Études de cas par client */
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.cs-card{display:flex;flex-direction:column;background:#fff;border:1px solid #E5E7EB;border-top:3px solid var(--mint);border-radius:6px;padding:1.8rem;text-decoration:none;color:var(--ink);transition:box-shadow .2s}
+.cs-card:hover{box-shadow:0 12px 30px -16px rgba(28,28,46,.35)}
+.cs-sector{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:0 0 .6rem}
+.cs-head .cs-sector{color:var(--mint)}
+.cs-name{font-family:var(--serif);font-weight:800;font-size:1.3rem;line-height:1.25;margin:0 0 .7rem}
+.cs-sum{font-size:.95rem;line-height:1.6;color:var(--ink2);margin:0 0 1rem}
+.cs-kpis{display:flex;gap:2rem;margin:.4rem 0 1rem}
+.cs-kpis .kpi{text-align:left}
+.cs-kpis .kpi strong{display:block;font-family:var(--serif);font-size:1.4rem;font-weight:800}
+.cs-kpis .kpi span{font-size:.78rem;color:var(--ink3)}
+.cs-head .cs-kpis .kpi strong{color:#fff}.cs-head .cs-kpis .kpi span{color:#A9ACC0}
+.cs-chs{list-style:none;margin:0 0 1.2rem;padding:0;display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;color:var(--ink2)}
+.cs-chs li::before{content:"— ";color:var(--mint)}
+.cs-card .cas-cta-link{margin-top:auto}
+.cs-toc{padding-top:2rem}
+.cs-toc ol{margin:.4rem 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.35rem}
+.cs-toc a{color:var(--blue);text-decoration:none;font-weight:600}
+.cs-ch{padding:2.2rem 0;border-bottom:1px solid #E5E7EB;max-width:900px}
+.cs-ch h2{font-size:1.5rem;margin:.2rem 0 1rem}
+.cs-brand{font-size:.78rem;font-weight:600;color:var(--blue);margin:0}
+.cs-p{font-size:1rem;line-height:1.7;color:var(--ink2);margin:0}
+.cs-temo{padding-top:2.5rem}.cs-temo .temo{max-width:760px}
+.cs-more{padding-top:2rem;padding-bottom:1rem}
+.cs-ch .cas-shots{margin-top:1.2rem}
