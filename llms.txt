@@ -34,7 +34,7 @@ Autres références : BNP Paribas Cardif, Puy du Fou, Groupe Barrière, Betclic,
 - [IA & automatisation](https://metricmind.fr/ia) : usages concrets de l'IA sur les données marketing
 - [Cas clients](https://metricmind.fr/cas-clients) : études de cas et témoignages
 - [À propos](https://metricmind.fr/a-propos) : parcours de Malick Ba et outils maîtrisés
-- [Consultant web analytics](https://metricmind.fr/consultant-analytics) : missions analytics GA4, Adobe, Piano, freelance ou cabinet
+- [Consultant web analytics](https://metricmind.fr/consultant-analytics) : missions analytics GA4, Adobe, Piano, en mission ou en accompagnement
 - [Audit GA4 et tracking](https://metricmind.fr/audit-ga4) : ce qui est vérifié et ce que vous recevez
 - [Tracking server-side](https://metricmind.fr/server-side-tracking) : GTM server, reverse proxy, Addingwell, Safari ITP
 - [Consultant CRO](https://metricmind.fr/consultant-cro) : programme de tests A/B

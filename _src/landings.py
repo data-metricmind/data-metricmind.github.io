@@ -3,21 +3,21 @@ LANDINGS = [
  {
   "slug": "consultant-analytics",
   "title": "Consultant web analytics GA4, Adobe, Piano : missions | Metricmind",
-  "desc": "Consultant web analytics senior depuis 2008 : audit GA4, Adobe Analytics, Piano, tracking server-side, Consent Mode, dashboards. En mission ponctuelle ou en accompagnement.",
-  "h1": "Consultant web analytics, en mission ou dans la durée",
-  "intro": "Metricmind intervient comme un consultant analytics senior : un expert qui cadre, audite et corrige votre mesure, avec la méthode et les partenaires d'un cabinet.",
+  "desc": "Conseil web analytics senior : audit GA4, Adobe Analytics, Piano, tracking server-side, Consent Mode, tableaux de bord. En mission ponctuelle ou en accompagnement, par Metricmind, cabinet data marketing.",
+  "h1": "Conseil en web analytics, en mission ou dans la durée",
+  "intro": "Metricmind cadre, audite et corrige votre mesure : l'exigence d'un consultant senior, la méthode et les partenaires d'un cabinet.",
   "sections": [
    ("Les missions analytics les plus fréquentes", "ul", [
      "Audit d'une configuration GA4, Adobe Analytics ou Piano Analytics",
      "Plan de marquage et implémentation dans Google Tag Manager",
-     "Migration d'outil : Universal Analytics vers GA4, passage à Adobe ou Piano",
+     "Changement d'outil analytics : vers GA4, Adobe Analytics ou Piano",
      "Tracking server-side et reverse proxy, avec Addingwell",
      "Bandeau cookies et Consent Mode v2 conformes",
      "Conversions Google Ads et Meta qui ne remontent pas",
      "Tableaux de bord Looker Studio et données consolidées dans BigQuery",
      "Programme de tests A/B et optimisation de la conversion"]),
    ("Les outils couverts", "p", "GA4, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), Google Tag Manager, BigQuery, Looker Studio, Optimizely, Microsoft Clarity. La recommandation part de votre besoin, pas d'un outil à vendre."),
-   ("Consultant freelance ou cabinet ?", "p", "Metricmind travaille comme un consultant analytics freelance : un interlocuteur senior unique, en mission courte ou longue, à distance ou sur place. Avec ce qu'apporte un cabinet : une méthode éprouvée, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
+   ("Comment Metricmind intervient", "p", "Un interlocuteur senior unique, du cadrage à la recette, en mission courte ou en accompagnement, à distance ou sur place. Derrière : une méthode éprouvée, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
    ("Quelques missions réalisées", "links", [
      ("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
      ("/cas-groupe-bancaire", "Migration du tracking vers Adobe Analytics sur 40 pays"),
@@ -94,8 +94,8 @@ LANDINGS = [
  {
   "slug": "consultant-cro",
   "title": "Consultant CRO : programme de tests A/B et optimisation | Metricmind",
-  "desc": "Consultant CRO : analyse du parcours, backlog de tests priorisé, tests A/B sur Optimizely, audit des résultats, revue automatisée par IA. Convertir plus avec le même trafic.",
-  "h1": "Consultant CRO : des tests qui servent à décider",
+  "desc": "Conseil CRO : analyse du parcours, backlog de tests priorisé, tests A/B sur Optimizely, audit des résultats, revue automatisée par IA. Convertir plus avec le même trafic.",
+  "h1": "Optimisation CRO : des tests qui servent à décider",
   "intro": "L'optimisation de la conversion commence par une mesure fiable. Ensuite, un programme de tests régulier montre ce qui marche vraiment, et pourquoi.",
   "sections": [
    ("Ce qui est fait", "ul", [
