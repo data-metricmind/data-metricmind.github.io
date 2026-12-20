@@ -34,6 +34,9 @@ FAQ_HTML = '<section id="faq" aria-labelledby="faq-title">\n  <h2 id="faq-title"
 NAV_ITEMS = [('/offres', 'Offres'), ('/ia', 'IA & automatisation'), ('/cas-clients', 'Cas clients'), ('/a-propos', 'À propos')]
 
 
+import hashlib as _hl
+ASSET_V = _hl.md5(open(os.path.join(os.path.dirname(SRC), 'assets', 'site.css'), 'rb').read() + open(os.path.join(os.path.dirname(SRC), 'assets', 'site.js'), 'rb').read()).hexdigest()[:8]
+
 def head(title, desc, path, extra=''):
     url = SITE + path
     return f'''<!DOCTYPE html>
@@ -65,7 +68,7 @@ def head(title, desc, path, extra=''):
 <meta name="twitter:image" content="https://metricmind.fr/og-image.png">
 <style>html.mm-locked body>*:not(#mm-gate){{visibility:hidden}}</style>
 <script>try{{if(localStorage.getItem('mm_access')!=='4380859c')document.documentElement.classList.add('mm-locked')}}catch(e){{document.documentElement.classList.add('mm-locked')}}</script>
-{extra}{TRACKING}<link rel="stylesheet" href="/assets/site.css">
+{extra}{TRACKING}<link rel="stylesheet" href="/assets/site.css?v={ASSET_V}">
 '''
 
 
@@ -105,7 +108,7 @@ def cta_band(title, text, lead):
 def foot(float_cta=True):
     fc = '<a href="/contact" class="float-cta" aria-label="Prendre contact">Parlons-en →</a>\n' if float_cta else ''
     return f'''{fc}{S("footer")}
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v={ASSET_V}"></script>
 <script src="/cc.js"></script>
 </body>
 </html>
