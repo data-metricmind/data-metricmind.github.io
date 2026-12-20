@@ -37,6 +37,8 @@ NAV_ITEMS = [('/offres', 'Offres'), ('/ia', 'IA & automatisation'), ('/cas-clien
 import hashlib as _hl
 ASSET_V = _hl.md5(open(os.path.join(os.path.dirname(SRC), 'assets', 'site.css'), 'rb').read() + open(os.path.join(os.path.dirname(SRC), 'assets', 'site.js'), 'rb').read()).hexdigest()[:8]
 
+ICON_V = _hl.md5(b''.join(open(os.path.join(os.path.dirname(SRC), f), 'rb').read() for f in ('favicon.ico', 'favicon.svg', 'apple-touch-icon.png'))).hexdigest()[:8]
+
 def head(title, desc, path, extra=''):
     url = SITE + path
     return f'''<!DOCTYPE html>
@@ -47,9 +49,9 @@ def head(title, desc, path, extra=''):
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v={ICON_V}" sizes="any">
+<link rel="icon" href="/favicon.svg?v={ICON_V}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v={ICON_V}">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
