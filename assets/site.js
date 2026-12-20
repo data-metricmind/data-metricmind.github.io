@@ -100,4 +100,4 @@
 })();
 
 // Photo fondateur : au toucher, alterne les deux portraits
-(function(){var f=document.querySelector('.founder-photo');if(!f)return;f.addEventListener('click',function(){f.classList.toggle('smile');});})();
+(function(){var f=document.querySelector('.founder-photo');if(!f)return;var b=f.querySelector('.fp-toggle');f.addEventListener('click',function(){var on=f.classList.toggle('smile');if(b)b.setAttribute('aria-pressed',on?'false':'true');});})();
