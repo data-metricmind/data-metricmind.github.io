@@ -31,7 +31,6 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il me donner des accès à mes outils ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, pas pour le scan. Trackmap analyse ce que votre site envoie publiquement depuis un navigateur. Les accès (GTM, GA4, CMP) ne sont utiles que pour un audit complet ou des corrections."}}, {"@type": "Question", "name": "Est-ce que Trackmap certifie ma conformité RGPD ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Trackmap constate des faits techniques : quel outil se déclenche, quand, et avec quels signaux. C'est une base solide pour vos décisions, mais cela ne remplace pas l'avis de votre DPO ou d'un juriste."}}, {"@type": "Question", "name": "Quels outils sont reconnus ?", "acceptedAnswer": {"@type": "Answer", "text": "Plus d'une centaine d'outils courants, répartis en onze catégories : CMP, gestionnaires de tags, analytics, publicité, CRM, CRO, chat… Un outil inconnu est tout de même listé avec son domaine, puis identifié manuellement."}}, {"@type": "Question", "name": "Et ensuite, qui corrige ?", "acceptedAnswer": {"@type": "Answer", "text": "Votre agence, votre intégrateur ou votre équipe interne, avec le plan priorisé. Je peux aussi cadrer et piloter les corrections pour vous."}}]}
 </script>
-<!-- CONSENT MODE v2 - défauts AVANT GTM -->
 <script>
 window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments);}
@@ -47,7 +46,6 @@ function gtag(){dataLayer.push(arguments);}
   window.mmConsentSaved=saved;
 })();
 </script>
-<!-- GTM : renseigner l'ID ci-dessous (GTM-XXXXXXX = désactivé) -->
 <script>
 (function(w,d,s,l,i){if(!/^GTM-[A-Z0-9]+$/.test(i)||i==='GTM-XXXXXXX')return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
 </script>
