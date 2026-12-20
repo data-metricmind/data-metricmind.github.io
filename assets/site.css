@@ -673,3 +673,9 @@ footer{background:#fff}
 .founder-photo .fp-alt{inset:auto;top:0;left:0;width:100%;height:auto}
 /* Accent violet : mots en couleur sur fond navy en lavande */
 #hero h1 em,.page-head em,.cta-band em{color:#ADA3F5}
+/* Logo : le picto tourne une fois à l'arrivée, puis au survol */
+.mm-spin{transform-box:fill-box;transform-origin:center}
+.mm-intro .nav-logo .mm-spin{animation:mmSpin .9s cubic-bezier(.25,.9,.3,1) .15s both}
+.nav-logo:hover .mm-spin{animation:mmSpin .7s cubic-bezier(.25,.9,.3,1) both}
+@keyframes mmSpin{0%{transform:rotate(0) scale(.6);opacity:.4}70%{transform:rotate(380deg) scale(1.08);opacity:1}100%{transform:rotate(360deg) scale(1)}}
+@media(prefers-reduced-motion:reduce){.mm-intro .nav-logo .mm-spin,.nav-logo:hover .mm-spin{animation:none}}

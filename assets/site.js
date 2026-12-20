@@ -101,3 +101,6 @@
 
 // Photo fondateur : au toucher, alterne les deux portraits
 (function(){var f=document.querySelector('.founder-photo');if(!f)return;var b=f.querySelector('.fp-toggle');f.addEventListener('click',function(){var on=f.classList.toggle('smile');if(b){b.setAttribute('aria-pressed',on?'false':'true');var st=b.querySelector('.fp-state');if(st)st.textContent=on?'Off':'On';}});})();
+
+// Logo : rotation d'accueil, une fois par visite
+(function(){try{if(!sessionStorage.getItem('mm_spun')){document.documentElement.classList.add('mm-intro');sessionStorage.setItem('mm_spun','1');}}catch(e){document.documentElement.classList.add('mm-intro');}})();
