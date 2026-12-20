@@ -4,12 +4,14 @@
 
 ## Offres
 
-1. Diagnostic offert (30 minutes) : les outils de mesure et de publicité présents sur un site, avant choix, après refus et après acceptation du bandeau cookies, avec 3 priorités classées par impact.
-2. Audit mesure & conversions (prix fixe) : localisation des conversions perdues ou mal attribuées (GA4, GTM, Google Ads, Meta, LinkedIn, CRM) et pilotage des corrections avec l'agence ou l'équipe du client.
-3. Optimisation CRO : analyse du parcours (Clarity, GA4), backlog de tests priorisé, pilotage des itérations et tests A/B.
-4. Formation & autonomie : formation des équipes marketing à GA4, Looker Studio et Google Tag Manager sur leurs propres données.
-5. Accompagnement continu : l'équivalent d'un responsable data, quelques jours par mois.
-6. IA & automatisation : reporting automatique, assistant connecté à GA4 en lecture seule, automatisations marketing (n8n, Make), agents data sur BigQuery, toujours construits sur une mesure fiable.
+Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour commencer, puis quatre étages à prix fixe, engagés seulement si besoin. Aucun outil à vendre : tout se construit sur la stack du client.
+
+0. Diagnostic offert (30 minutes) : restitution en visio, carte des outils présents, 3 priorités classées par impact, recommandation sur l'étape à engager.
+1. Fiabiliser : audit de la mesure du clic à la vente, correction de la collecte et du bandeau cookies (Consent Mode v2), server-side avec Addingwell si utile. Livrables : rapport d'audit avec pertes et coût estimé, plan de corrections priorisé, corrections faites ou pilotées, recette.
+2. Comprendre : réconciliation des sources (site, campagnes, ventes, CRM), tableaux de bord et analyses récurrentes, formation des équipes sur leurs propres données.
+3. Optimiser et anticiper : analyse du parcours et tests A/B (CRO), segmentation clients (RFM, risque de churn), alertes automatiques sur les indicateurs clés.
+4. Agents IA : données structurées pour des agents, questions en langage naturel, reporting et synthèses automatisés, automatisations marketing (n8n, Make).
+En option : accompagnement continu, l'équivalent d'un référent data quelques jours par mois.
 
 ## Études de cas
 
