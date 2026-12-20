@@ -98,3 +98,6 @@
   }
   if(document.body)build();else document.addEventListener('DOMContentLoaded',build);
 })();
+
+// Photo fondateur : au toucher, alterne les deux portraits
+(function(){var f=document.querySelector('.founder-photo');if(!f)return;f.addEventListener('click',function(){f.classList.toggle('smile');});})();

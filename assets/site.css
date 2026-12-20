@@ -656,3 +656,7 @@ footer{background:#fff}
 .et-price{margin:.5rem 0 .8rem;font-size:.9rem;color:var(--ink2)}
 .et-price strong{color:var(--ink);font-weight:700}
 .et-price-all{font-size:1rem;margin:-.4rem 0 1.6rem}
+.founder-photo{position:relative;cursor:pointer}
+.founder-photo .fp-alt{position:absolute;inset:0;opacity:0;transition:opacity .45s ease}
+.founder-photo:hover .fp-alt,.founder-photo.smile .fp-alt{opacity:1}
+@media(prefers-reduced-motion:reduce){.founder-photo .fp-alt{transition:none}}
