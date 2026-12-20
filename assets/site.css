@@ -675,10 +675,11 @@ footer{background:#fff}
 #hero h1 em,.page-head em,.cta-band em{color:#ADA3F5}
 /* Logo : le picto tourne une fois à l'arrivée, puis au survol */
 .mm-spin{transform-box:fill-box;transform-origin:center}
-.mm-intro .nav-logo .mm-spin{animation:mmSpin .9s cubic-bezier(.25,.9,.3,1) .15s both}
+.nav-logo .mm-spin{animation:mmLoop 5s cubic-bezier(.25,.9,.3,1) .3s infinite}
 .nav-logo:hover .mm-spin{animation:mmSpin .7s cubic-bezier(.25,.9,.3,1) both}
 @keyframes mmSpin{0%{transform:rotate(0) scale(.6);opacity:.4}70%{transform:rotate(380deg) scale(1.08);opacity:1}100%{transform:rotate(360deg) scale(1)}}
-@media(prefers-reduced-motion:reduce){.mm-intro .nav-logo .mm-spin,.nav-logo:hover .mm-spin{animation:none}}
+@keyframes mmLoop{0%{transform:rotate(0) scale(1)}12%{transform:rotate(380deg) scale(1.1)}18%,100%{transform:rotate(360deg) scale(1)}}
+@media(prefers-reduced-motion:reduce){.nav-logo .mm-spin,.nav-logo:hover .mm-spin{animation:none}}
 /* À propos : tablette, photo à côté du texte ; chiffres sur 3 colonnes */
 @media(min-width:600px) and (max-width:860px){
   .founder{grid-template-columns:240px 1fr;gap:2rem}
