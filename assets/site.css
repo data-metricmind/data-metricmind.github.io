@@ -679,3 +679,10 @@ footer{background:#fff}
 .nav-logo:hover .mm-spin{animation:mmSpin .7s cubic-bezier(.25,.9,.3,1) both}
 @keyframes mmSpin{0%{transform:rotate(0) scale(.6);opacity:.4}70%{transform:rotate(380deg) scale(1.08);opacity:1}100%{transform:rotate(360deg) scale(1)}}
 @media(prefers-reduced-motion:reduce){.mm-intro .nav-logo .mm-spin,.nav-logo:hover .mm-spin{animation:none}}
+/* À propos : tablette, photo à côté du texte ; chiffres sur 3 colonnes */
+@media(min-width:600px) and (max-width:860px){
+  .founder{grid-template-columns:240px 1fr;gap:2rem}
+  .founder-photo{max-width:none}
+  .founder .about-stats{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:599px){.founder .about-stats{grid-template-columns:1fr}}
