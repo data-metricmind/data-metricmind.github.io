@@ -182,7 +182,7 @@ page('offres.html',
      'Un diagnostic offert, puis quatre offres à prix fixe : fiabiliser la mesure, comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA. Avec les livrables de chaque offre.',
      '/offres',
      page_head('', 'Ce que Metricmind fait, et ce que vous recevez',
-               "Un diagnostic pour commencer, puis quatre offres, à choisir selon vos besoins. Pour chacun : ce que vous recevez.") +
+               "Un diagnostic pour commencer, puis quatre offres, à choisir selon vos besoins. Pour chacune : ce que vous recevez.") +
      OFFRES_NAV +
      '\n' + offres + '\n' + S('deroule') + '\n' + S('roles') + '\n' + FAQ_HTML + '\n' +
      cta_band('Vous ne savez pas par où <em>commencer ?</em>', 'Commencez par le diagnostic offert : en 30 minutes, on sait ce qui mérite votre attention.', 'offres_cta'),
