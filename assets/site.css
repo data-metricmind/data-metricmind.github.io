@@ -544,7 +544,7 @@ footer{background:#fff}
 .pw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:2rem}
 .pw-h{font-family:var(--serif);font-weight:800;font-size:1.05rem;line-height:1.3;margin:0 0 .5rem;color:var(--ink)}
 .pw p:not(.pw-h){margin:0;font-size:.95rem;line-height:1.6;color:var(--ink2)}
-.dr-steps{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:none}
+.dr-steps{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem;counter-reset:none}
 .dr-steps li{border-top:2px solid var(--mint);padding-top:1rem}
 .dr-n{font-family:var(--serif);font-weight:800;color:var(--mint);font-size:.85rem;letter-spacing:.08em}
 .dr-h{font-family:var(--serif);font-weight:800;font-size:1.1rem;margin:.4rem 0 .5rem;color:var(--ink)}
