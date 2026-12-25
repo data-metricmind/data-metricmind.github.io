@@ -129,7 +129,7 @@ def page(fname, title, desc, path, body, extra_head='', page_style='', float_cta
 
 # ---------- Sections dérivées ----------
 HOME_OFFRES = '''<section id="offres-home" aria-labelledby="ho-title">
-  <h2 id="ho-title">Un diagnostic offert, puis quatre étapes</h2>
+  <h2 id="ho-title">Un diagnostic offert, puis quatre offres</h2>
   <div class="home-offres home-4">
     <a href="/offres#fiabiliser" class="ho main"><span class="ho-n">01 · Fiabiliser</span><span class="ho-t">Des chiffres justes, du clic à la vente</span><span class="ho-d">Audit de la mesure, collecte et bandeau cookies corrigés, server-side quand c'est utile.</span><span class="ho-go">Voir l'offre →</span></a>
     <a href="/offres#comprendre" class="ho"><span class="ho-n">02 · Comprendre</span><span class="ho-t">Des tableaux de bord orientés décision</span><span class="ho-d">Vos sources réconciliées, des analyses récurrentes, une équipe formée pour les exploiter.</span><span class="ho-go">Voir l'offre →</span></a>
@@ -179,10 +179,10 @@ page('index.html',
 
 page('offres.html',
      'Offres : diagnostic, fiabiliser, comprendre, optimiser, agents IA | Metricmind',
-     'Un diagnostic offert, puis quatre étapes à prix fixe : fiabiliser la mesure, comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA. Avec les livrables de chaque offre.',
+     'Un diagnostic offert, puis quatre offres à prix fixe : fiabiliser la mesure, comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA. Avec les livrables de chaque offre.',
      '/offres',
      page_head('', 'Ce que Metricmind fait, et ce que vous recevez',
-               "Un diagnostic pour commencer, puis quatre étapes, à engager selon vos besoins. Pour chacun : ce que vous recevez.") +
+               "Un diagnostic pour commencer, puis quatre offres, à choisir selon vos besoins. Pour chacun : ce que vous recevez.") +
      OFFRES_NAV +
      '\n' + offres + '\n' + S('deroule') + '\n' + S('roles') + '\n' + FAQ_HTML + '\n' +
      cta_band('Vous ne savez pas par où <em>commencer ?</em>', 'Commencez par le diagnostic offert : en 30 minutes, on sait ce qui mérite votre attention.', 'offres_cta'),
