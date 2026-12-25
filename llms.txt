@@ -11,7 +11,7 @@ Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour c
 2. Comprendre : réconciliation des sources (site, campagnes, ventes, CRM), tableaux de bord et analyses récurrentes (segmentation clients comprise si utile), formation des équipes sur leurs propres données.
 3. Optimiser : analyse du parcours, points de friction et tests A/B (CRO) pour convertir plus avec le même trafic.
 4. Agents IA : données structurées pour des agents, questions en langage naturel, reporting et synthèses automatisés, automatisations marketing (n8n, Make).
-En option : accompagnement continu, l'équivalent d'un référent data quelques jours par mois.
+Dans la durée : référent data, à partir de 2 000 € HT par mois, jusqu'à 2 jours par mois. Engagement de 3 mois, puis au mois.
 
 ## Études de cas
 

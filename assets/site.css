@@ -689,3 +689,11 @@ footer{background:#fff}
 @media(max-width:599px){.founder .about-stats{grid-template-columns:1fr}}
 
 @media(max-width:480px){#hero .hero-stats strong{font-size:1.5rem}}
+
+/* Offres : résumé en trois temps */
+.et-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0 0 1.8rem}
+.et-steps a{display:flex;flex-direction:column;gap:.25rem;padding:1.1rem 1.2rem;border:1px solid #E5E7EB;border-top:3px solid var(--mint);border-radius:6px;text-decoration:none;color:var(--ink);background:#fff}
+.et-steps span{font-size:.8rem;color:var(--ink2)}
+.et-steps strong{font-size:1.15rem}
+.et-steps em{font-style:normal;font-size:.95rem;color:var(--ink2)}
+@media(max-width:700px){.et-steps{grid-template-columns:1fr;gap:.7rem}}
