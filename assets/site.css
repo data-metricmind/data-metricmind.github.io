@@ -718,3 +718,8 @@ footer{background:#fff}
 section{padding-top:72px;padding-bottom:72px}
 @media(max-width:1000px){section{padding-top:56px;padding-bottom:56px}.cta-band{padding-top:72px;padding-bottom:72px}}
 @media(max-width:640px){section{padding-top:40px;padding-bottom:40px}.cta-band{padding-top:56px;padding-bottom:56px}.page-head{padding-bottom:36px}#contact{padding-bottom:56px}}
+
+/* Niveaux de confidentialité (offre Agents IA) */
+.conf-detail{margin-bottom:1rem}
+.conf-detail .ref-mois{grid-template-columns:repeat(3,1fr);margin-bottom:0}
+@media(max-width:700px){.conf-detail .ref-mois{grid-template-columns:1fr}}
