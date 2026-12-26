@@ -247,7 +247,7 @@ page('a-propos.html',
      '/a-propos',
      page_head('À propos', 'Metricmind, et la personne derrière',
                'Un cabinet data marketing mené par son fondateur, Malick Ba, avec des partenaires techniques selon les projets.') +
-     '\n' + S('about').replace('\n','') + '\n' + S('references') + S('logos') + '\n' + S('outils') + '\n' +
+     '\n' + S('about').replace('\n','') + '\n' + re.sub(r'\s*<p class="(?:partner|certifs)">.*?</p>', '', S('references'), flags=re.S) + S('logos') + '\n' + S('outils') + '\n' +
      cta_band('Envie d’en <em>parler ?</em>', 'Un échange de 30 minutes, gratuit et sans engagement.', 'apropos_cta'),
      extra_head=PERSON_LD)
 
