@@ -3,9 +3,9 @@ LANDINGS = [
  {
   "slug": "consultant-analytics",
   "title": "Consultant web analytics GA4, Adobe, Piano : missions | Metricmind",
-  "desc": "Conseil web analytics senior : audit GA4, Adobe Analytics, Piano, tracking server-side, Consent Mode, tableaux de bord. En mission ponctuelle ou en accompagnement, par Metricmind, cabinet data marketing.",
+  "desc": "Conseil web analytics : audit GA4, Adobe Analytics, Piano, tracking server-side, Consent Mode, tableaux de bord. En mission ponctuelle ou en accompagnement, par Metricmind, cabinet data marketing.",
   "h1": "Conseil en web analytics, en mission ou dans la durée",
-  "intro": "Metricmind cadre, audite et corrige votre mesure : l'exigence d'un consultant senior, la méthode et les partenaires d'un cabinet.",
+  "intro": "Metricmind cadre, audite et corrige votre mesure : la méthode et les partenaires d'un cabinet, du cadrage au suivi.",
   "sections": [
    ("Les missions analytics les plus fréquentes", "ul", [
      "Audit d'une configuration GA4, Adobe Analytics ou Piano Analytics",
@@ -17,7 +17,7 @@ LANDINGS = [
      "Tableaux de bord Looker Studio et données consolidées dans BigQuery",
      "Programme de tests A/B et optimisation de la conversion"]),
    ("Les outils couverts", "p", "GA4, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), Google Tag Manager, BigQuery, Looker Studio, Optimizely, Microsoft Clarity. La recommandation part de votre besoin, pas d'un outil à vendre."),
-   ("Comment Metricmind intervient", "p", "Un consultant senior cadre et valide chaque mission, en mission courte ou dans la durée, à distance ou sur place. Derrière : une méthode éprouvée, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
+   ("Comment Metricmind intervient", "p", "En mission courte ou dans la durée, à distance ou sur place, avec le même déroulé : cadrage, réalisation, restitution et point à 30 jours. Derrière : des contrôles à chaque étape, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
    ("Quelques missions réalisées", "links", [
      ("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
      ("/cas-groupe-bancaire", "Migration du tracking vers Adobe Analytics sur 40 pays"),

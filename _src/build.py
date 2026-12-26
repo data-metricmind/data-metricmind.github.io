@@ -172,7 +172,7 @@ OFFRES_NAV = '''<div class="offres-nav" role="navigation" aria-label="Sommaire d
 # ---------- Pages ----------
 page('index.html',
      'Metricmind, cabinet data marketing : consultant analytics, GA4, server-side, CRO',
-     'Cabinet data marketing mené par un consultant analytics senior : audit GA4, Adobe et Piano, tracking server-side, tableaux de bord, CRO et agents IA. Missions ponctuelles ou accompagnement. Diagnostic offert.',
+     'Cabinet data marketing, une méthode éprouvée du cadrage au suivi : audit GA4, Adobe et Piano, tracking server-side, tableaux de bord, CRO et agents IA. Missions ponctuelles ou accompagnement. Diagnostic offert.',
      '/',
      S('hero') + '\n' + S('references') + '\n' + S('pourqui') + '\n' + HOME_OFFRES + '\n' + S('pourquoi') + '\n' +
      cta_band('Qu’est-ce qui dort <em>dans vos données ?</em>', '30 minutes pour les repérer ensemble, sans engagement. Avec une réponse franche sur ce qui peut être fait.', 'home_cta'),
