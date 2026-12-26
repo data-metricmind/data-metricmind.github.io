@@ -16,7 +16,7 @@ LANDINGS = [
      "Conversions Google Ads et Meta qui ne remontent pas",
      "Tableaux de bord Looker Studio et données consolidées dans BigQuery",
      "Programme de tests A/B et optimisation de la conversion"]),
-   ("Les outils couverts", "p", "GA4, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), Google Tag Manager, BigQuery, Looker Studio, Optimizely, Microsoft Clarity. La recommandation part de votre besoin, pas d'un outil à vendre."),
+   ("Les outils couverts", "p", "GA4, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), Google Tag Manager, BigQuery, Looker Studio, Optimizely, Microsoft Clarity. La recommandation part de votre besoin et des outils que vous avez déjà."),
    ("Comment Metricmind intervient", "p", "En mission courte ou dans la durée, à distance ou sur place, avec le même déroulé : cadrage, réalisation, restitution et point à 30 jours. Derrière : des contrôles à chaque étape, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
    ("Quelques missions réalisées", "links", [
      ("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
