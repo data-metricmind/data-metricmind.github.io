@@ -17,7 +17,7 @@ Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour c
 
 - [Groupe Webcare (Treated, Focused)](https://metricmind.fr/cas-webcare) : depuis 2019, santé en ligne dans 10 pays. Stack data dans BigQuery et dbt, migration GA4 sur une quinzaine de sites, server-side (Google Tag Gateway, sGTM) ; enquête tracking sur un écart GA4 / commandes réelles (correctif en production, 68 % des achats à identifiant cassé récupérés) ; reverse proxy server-side avec Addingwell sur Focused (cookies de 400 jours au lieu de 7 sur Safari) ; tableaux de bord Looker Studio avec les équipes produit, clinique et service client ; identifiant client unique ; programme d'expérimentation de 3 à 4 tests par mois.
 - [Hoopzi](https://metricmind.fr/cas-hoopzi) : e-commerce de luminaires vendu dans plusieurs pays. Mise en place de la mesure et passage au server-side, tableau de bord Looker Studio commun à tous les prestataires (SEO, SEA), analyses aux périodes charnières, optimisation du parcours d'achat (fiches produits, pages collections), accompagnement du fondateur.
-- [Groupe bancaire international](https://metricmind.fr/cas-groupe-bancaire) (mission via agence) : migration du tracking vers Adobe Analytics, déployée dans 40 pays.
+- [iProspect](https://metricmind.fr/cas-iprospect) (agence media) : cadrage et pilotage de missions d'audit Analytics et de conseil en mesure, offres Analytics et CRO, automatisation des diagnostics, montée en compétences sur Adobe et Piano ; pour un groupe bancaire international, migration du tracking vers Adobe Analytics déployée dans 40 pays. Témoignage d'Arlinda Selimi, Directrice Tracking & Analytics France chez iProspect.
 
 ## Expertise
 

@@ -20,7 +20,7 @@ LANDINGS = [
    ("Comment Metricmind intervient", "p", "En mission courte ou dans la durée, à distance ou sur place, avec le même déroulé : cadrage, réalisation, restitution et point à 30 jours. Derrière : des contrôles à chaque étape, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
    ("Quelques missions réalisées", "links", [
      ("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
-     ("/cas-groupe-bancaire", "Migration du tracking vers Adobe Analytics sur 40 pays"),
+     ("/cas-iprospect#adobe", "Migration du tracking vers Adobe Analytics sur 40 pays"),
      ("/cas-webcare#server-side", "Reverse proxy server-side avec Addingwell sur un site santé")]),
   ],
   "faq": [

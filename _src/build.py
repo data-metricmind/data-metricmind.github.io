@@ -213,7 +213,7 @@ for c in CASES:
     body += '<section class="cs-body">' + ''.join(_chapter(ch) for ch in c["chapters"]) + '</section>\n'
     if c["temo"]:
         q, n, r = c["temo"]
-        body += f'<section class="cs-temo"><div class="temo"><div class="temo-mark" aria-hidden="true">“</div><p class="temo-q">"{q}"</p><div class="temo-a"><div class="temo-av" aria-hidden="true">{n[0]}</div><div><div class="temo-name">{n}</div><div class="temo-role">{r}</div></div></div></div></section>\n'
+        body += f'<section class="cs-temo"><div class="temo"><div class="temo-mark" aria-hidden="true">“</div><p class="temo-q">"{q}"</p><div class="temo-a"><div class="temo-av" aria-hidden="true">{"".join(w[0] for w in n.split()[:2])}</div><div><div class="temo-name">{n}</div><div class="temo-role">{_html.escape(r)}</div></div></div></div></section>\n'
     others = [o for o in CASES if o is not c]
     body += '<section class="cs-more"><p class="cas-sec">Autres études de cas</p><ul class="lp-links">' + ''.join(f'<li><a href="/{o["slug"]}">{o["client"]} : {o["teaser"]} →</a></li>' for o in others) + '<li><a href="/cas-clients">Toutes les études de cas →</a></li></ul></section>\n'
     body += cta_band('Une situation <em>similaire ?</em>', 'Parlons-en. 30 minutes suffisent pour savoir ce qui peut être fait.', c["slug"].replace('-', '_') + '_cta')
