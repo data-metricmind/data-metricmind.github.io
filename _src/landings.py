@@ -17,14 +17,14 @@ LANDINGS = [
      "Tableaux de bord Looker Studio et données consolidées dans BigQuery",
      "Programme de tests A/B et optimisation de la conversion"]),
    ("Les outils couverts", "p", "GA4, Adobe Analytics, Piano Analytics, Piwik PRO, Matomo, Commanders Act (TagCommander), Google Tag Manager, BigQuery, Looker Studio, Optimizely, Microsoft Clarity. La recommandation part de votre besoin, pas d'un outil à vendre."),
-   ("Comment Metricmind intervient", "p", "Un interlocuteur senior unique, du cadrage à la recette, en mission courte ou en accompagnement, à distance ou sur place. Derrière : une méthode éprouvée, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
+   ("Comment Metricmind intervient", "p", "Un consultant senior cadre et valide chaque mission, en mission courte ou dans la durée, à distance ou sur place. Derrière : une méthode éprouvée, des partenaires techniques pour absorber la charge, et une documentation transmise en fin de mission."),
    ("Quelques missions réalisées", "links", [
      ("/cas-webcare#tracking", "Enquête tracking : trouver pourquoi GA4 perdait des commandes"),
      ("/cas-groupe-bancaire", "Migration du tracking vers Adobe Analytics sur 40 pays"),
      ("/cas-webcare#server-side", "Reverse proxy server-side avec Addingwell sur un site santé")]),
   ],
   "faq": [
-   ("Combien de temps dure une mission analytics ?", "Le diagnostic prend 30 minutes. Un audit va de quelques jours à quelques semaines selon le nombre de sites, d'outils et de marchés. Un accompagnement continu se compte en jours par mois."),
+   ("Combien de temps dure une mission analytics ?", "Le diagnostic prend 30 minutes. Un audit va de quelques jours à quelques semaines selon le nombre de sites, d'outils et de marchés. Le suivi avec un référent data va jusqu'à 2 jours par mois."),
    ("Metricmind intervient-il pour des agences ?", "Oui. Metricmind renforce régulièrement des agences média et web sur l'audit, le cadrage des projets de mesure et les réponses aux appels d'offres."),
    ("Les missions se font-elles à distance ?", "La plupart, oui. Des réunions sur place restent possibles, en particulier en Île-de-France."),
   ],
@@ -51,7 +51,7 @@ LANDINGS = [
      "Le parcours e-commerce ou de génération de leads, étape par étape",
      "La collecte server-side, quand elle existe"]),
    ("Ce que vous recevez", "ul", [
-     "Un rapport d'audit : les pertes localisées et leur coût estimé",
+     "Un rapport d'audit : les pertes localisées et leur impact sur vos décisions",
      "Un plan de corrections priorisé, avec qui fait quoi",
      "Les corrections, faites directement ou pilotées avec votre agence",
      "Une recette complète de la collecte"]),

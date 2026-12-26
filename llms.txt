@@ -4,14 +4,14 @@
 
 ## Offres
 
-Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour commencer, puis quatre offres à prix fixe, engagées seulement si besoin. Missions à partir de 1 500 € HT. Aucun outil à vendre : tout se construit sur la stack du client.
+Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour commencer, puis cinq offres, engagées seulement si besoin. Missions à partir de 1 500 € HT. Aucun outil à vendre : tout se construit sur la stack du client.
 
 0. Diagnostic offert (30 minutes) : restitution en visio, carte des outils présents, 3 priorités classées par impact, recommandation sur l'offre à choisir.
 1. Fiabiliser : audit de la mesure du clic à la vente, correction de la collecte et du bandeau cookies (Consent Mode v2), server-side avec Addingwell si utile. Livrables : rapport d'audit avec pertes localisées et impact sur les décisions, plan de corrections priorisé, corrections faites ou pilotées, recette.
 2. Comprendre : réconciliation des sources (site, campagnes, ventes, CRM), tableaux de bord et analyses récurrentes (segmentation clients comprise si utile), formation des équipes sur leurs propres données.
 3. Optimiser : analyse du parcours, points de friction et tests A/B (CRO) pour convertir plus avec le même trafic.
-4. Agents IA : données structurées pour des agents, questions en langage naturel, reporting et synthèses automatisés, automatisations marketing (n8n, Make).
-Dans la durée : référent data, à partir de 2 000 € HT par mois, jusqu'à 2 jours par mois. Engagement de 3 mois, puis au mois.
+4. Agents IA : un assistant branché sur les ventes, les campagnes et le site, avec une définition par indicateur et 20 questions testées avant ouverture. Pilote à partir de 6 000 € HT. Aussi : reporting, synthèses et automatisations marketing (n8n, Make).
+5. Suivre : un référent data, à partir de 2 000 € HT par mois, jusqu'à 2 jours par mois. Engagement de 3 mois, puis au mois.
 
 ## Études de cas
 

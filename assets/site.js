@@ -54,7 +54,7 @@
   var f=document.getElementById('contact-form');if(!f)return;var _f=f,err=document.getElementById('form-error'),ok=document.getElementById('form-success');
   var btn=f.querySelector('button[type=submit]');
   function showErr(html){err.innerHTML=html;err.style.display='block';}
-  var fallback=' Vous pouvez aussi m\'écrire directement à <a href="mailto:contact@metricmind.fr">contact@metricmind.fr</a>.';
+  var fallback=' Vous pouvez aussi écrire directement à <a href="mailto:contact@metricmind.fr">contact@metricmind.fr</a>.';
   f.addEventListener('submit',function(e){
     e.preventDefault();err.style.display='none';
     if(!f.checkValidity()){showErr('Merci de renseigner votre nom, un email valide et votre message.');return;}
