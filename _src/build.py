@@ -243,7 +243,7 @@ page('cas-clients.html',
 
 page('a-propos.html',
      'À propos : Metricmind et son fondateur, Malick Ba | Metricmind',
-     "Metricmind, cabinet data marketing fondé par Malick Ba, consultant senior depuis 2008 : fiabiliser, comprendre et exploiter vos données, avec des partenaires techniques.",
+     "Metricmind, cabinet data marketing fondé par Malick Ba, dans le métier depuis 2009 : fiabiliser, comprendre et exploiter vos données, avec des partenaires techniques.",
      '/a-propos',
      page_head('À propos', 'Metricmind, et la personne derrière',
                'Un cabinet data marketing mené par son fondateur, Malick Ba, avec des partenaires techniques selon les projets.') +

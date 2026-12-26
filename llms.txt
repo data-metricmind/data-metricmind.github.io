@@ -1,6 +1,6 @@
 # Metricmind, cabinet data marketing
 
-> Metricmind est le cabinet de Malick Ba, consultant senior Data & Performance depuis 2008 (Bois-Colombes, France). Metricmind aide les entreprises qui investissent en acquisition à mesurer correctement leurs conversions, du clic publicitaire jusqu'au lead ou à la vente, puis à en gagner davantage : tracking, bandeau cookies (Consent Mode v2), server-side, CRO, dashboards et IA appliquée aux données marketing.
+> Metricmind est le cabinet de Malick Ba, consultant senior Data & Performance, dans le métier depuis 2009 (Bois-Colombes, France). Metricmind aide les entreprises qui investissent en acquisition à mesurer correctement leurs conversions, du clic publicitaire jusqu'au lead ou à la vente, puis à en gagner davantage : tracking, bandeau cookies (Consent Mode v2), server-side, CRO, dashboards et IA appliquée aux données marketing.
 
 ## Offres
 
