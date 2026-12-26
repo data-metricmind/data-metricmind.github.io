@@ -712,3 +712,8 @@ footer{background:#fff}
 .et-continu{background:#fff;border:1px solid #E5E7EB;border-top:3px solid var(--mint)}
 .home-offres .ho-wide{grid-column:1/-1}
 
+
+/* Espaces entre sections : resserrés, surtout sur mobile et tablette */
+section{padding-top:72px;padding-bottom:72px}
+@media(max-width:1000px){section{padding-top:56px;padding-bottom:56px}.cta-band{padding-top:72px;padding-bottom:72px}}
+@media(max-width:640px){section{padding-top:40px;padding-bottom:40px}.cta-band{padding-top:56px;padding-bottom:56px}.page-head{padding-bottom:36px}#contact{padding-bottom:56px}}
