@@ -62,7 +62,7 @@ LANDINGS = [
    ("L'audit couvre-t-il Adobe Analytics ou Piano ?", "Oui. La même méthode s'applique à Adobe Analytics, Piano Analytics, Piwik PRO et Matomo."),
    ("Qui fait les corrections ?", "La configuration est corrigée directement. Les développements sur le site sont faits par votre équipe ou votre agence, avec un pilotage et une recette côté Metricmind."),
   ],
-  "cta": ("Vos chiffres sont-ils <em>justes ?</em>", "Commencez par le diagnostic offert : en 30 minutes, vous savez ce qui fuit."),
+  "cta": ("Vos chiffres sont-ils <em>justes ?</em>", "Commencez par le diagnostic offert : en 30 minutes, vous savez quoi vérifier en priorité."),
  },
  {
   "slug": "server-side-tracking",
