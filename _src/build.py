@@ -257,6 +257,25 @@ page('contact.html',
      '/contact',
      re.sub(r'<h2 class="contact-title" id="contact-title">(.*?)</h2>', r'<h1 class="contact-title" id="contact-title">\1</h1>', S('contact'), flags=re.S), float_cta=False)
 
+# ---------- /carte : destination du QR code de la carte de visite (hors menu et sitemap) ----------
+page('carte.html',
+     'Malick Ba, fondateur de Metricmind',
+     'Metricmind, cabinet data marketing. Ne laissez pas dormir vos données.',
+     '/carte',
+     page_head('', 'Malick Ba', 'Fondateur de Metricmind, cabinet data marketing. Vos données marketing fiabilisées, comprises et utilisées pour décider.').replace('</section>', """  <div class="actions">
+    <a href="mailto:contact@metricmind.fr" class="btn-p" data-lead="carte_email">Envoyer un email</a>
+    <a href="https://calendly.com/data-metricmind/30min" target="_blank" rel="noopener" class="btn-g" data-lead="carte_rdv">Réserver 30 minutes</a>
+  </div>
+  <p class="more"><a href="/offres">Voir les offres →</a></p>
+</section>"""),
+     extra_head='<meta name="robots" content="noindex, follow">\n', float_cta=False,
+     page_style='''.page-head .actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2rem;position:relative}
+.page-head .btn-p{color:#fff}
+.page-head .btn-g{color:#fff;border:1px solid rgba(255,255,255,.35);padding:.85rem 1.3rem;border-radius:8px}
+.page-head .more{position:relative}
+.page-head .more a{color:#ADA3F5}
+.page-head{min-height:calc(100vh - 120px);min-height:calc(100svh - 120px);display:flex;flex-direction:column;justify-content:center}''')
+
 IA_FAQ = [('Faut-il déjà avoir une mesure bien configurée ?', "C'est préférable, puisque l'IA lira ces données. Si la mesure n'est pas fiable, on commence par l'offre Fiabiliser."), ('Mes données sont-elles utilisées pour entraîner les modèles ?', "Avec les offres professionnelles des éditeurs, les données ne servent pas à l'entraînement, selon leurs conditions. On choisit les outils et les accès avec vous, et on évite d'envoyer des données personnelles."), ('Combien ça coûte ?', 'Le pilote d’un assistant branché sur vos données démarre à 6 000 € HT, à prix fixe, annoncé par écrit avant de commencer. Un reporting ou une automatisation se chiffre après le premier échange, selon vos outils. Le suivi dans la durée se fait avec le référent data, à partir de 2 000 € HT par mois. Les abonnements aux outils (IA, automatisation) restent à votre nom et à votre charge.'), ("Proposez-vous des formations à l'IA ?", "Pas de formation généraliste à l'IA. En revanche, votre équipe est formée à utiliser les automatisations et assistants mis en place, sur vos propres données.")]
 ia_faq_html = '<section id="faq" aria-labelledby="faq-title">\n\n  <h2 id="faq-title">Avant de se lancer</h2>\n  <div class="faq">\n' + ''.join(f'    <details><summary>{q}</summary><p>{a}</p></details>\n' for q,a in IA_FAQ) + '  </div>\n</section>\n'
 IA_LD = '<script type="application/ld+json">\n' + __import__('json').dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in IA_FAQ]}, ensure_ascii=False) + '\n</script>\n'
