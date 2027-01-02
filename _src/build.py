@@ -95,12 +95,12 @@ def page_head(label, h1, intro):
 '''
 
 
-def cta_band(title, text, lead):
+def cta_band(title, text, lead, primary='Parlons de votre situation →'):
     return f'''<section class="cta-band">
   <h2>{title}</h2>
   <p>{text}</p>
   <div class="actions">
-    <a href="/contact" class="btn-p" data-lead="{lead}">Parlons de votre situation →</a>
+    <a href="/contact" class="btn-p" data-lead="{lead}">{primary}</a>
     <a href="/contact?sujet=Diagnostic" class="btn-g" data-lead="{lead}_diagnostic">Demander mon diagnostic offert</a>
   </div>
 </section>
@@ -128,16 +128,33 @@ def page(fname, title, desc, path, body, extra_head='', page_style='', float_cta
 
 
 # ---------- Sections dérivées ----------
-HOME_OFFRES = '''<section id="offres-home" aria-labelledby="ho-title">
-  <h2 id="ho-title">Un diagnostic offert, puis cinq offres</h2>
-  <div class="home-offres home-4">
-    <a href="/offres#fiabiliser" class="ho main"><span class="ho-n">01 · Fiabiliser</span><span class="ho-t">Des chiffres justes, du clic à la vente</span><span class="ho-d">Audit de la mesure, collecte et bandeau cookies corrigés, server-side quand c'est utile.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#comprendre" class="ho"><span class="ho-n">02 · Comprendre</span><span class="ho-t">Des tableaux de bord orientés décision</span><span class="ho-d">Vos sources réconciliées, des analyses récurrentes, une équipe formée pour les exploiter.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#anticiper" class="ho"><span class="ho-n">03 · Optimiser</span><span class="ho-t">Convertir plus avec le même trafic</span><span class="ho-d">Analyse du parcours, points de friction, tests A/B mesurés.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#agents" class="ho"><span class="ho-n">04 · Agents IA</span><span class="ho-t">Posez vos questions à vos données</span><span class="ho-d">Un assistant branché sur vos ventes, vos campagnes et votre site, testé avant ouverture.</span><span class="ho-go">Voir l'offre →</span></a>
-    <a href="/offres#accompagnement" class="ho ho-wide"><span class="ho-n">05 · Suivre</span><span class="ho-t">Un référent data, sans le recruter</span><span class="ho-d">Vos chiffres surveillés, expliqués et utilisés pour décider, mois après mois.</span><span class="ho-go">Voir l'offre →</span></a>
+HOME_QUESTIONS = '''<section id="questions" aria-labelledby="q-title">
+  <h2 id="q-title">Par quelle question commencer ?</h2>
+  <div class="q-grid">
+    <p class="q">Quels canaux nous rapportent vraiment des ventes ?</p>
+    <p class="q">À quelle étape perdons-nous des clients ?</p>
+    <p class="q">Pourquoi nos outils n'affichent-ils pas le même chiffre ?</p>
+    <p class="q">Sur quoi concentrer nos efforts le mois prochain ?</p>
   </div>
-  <p class="more" style="display:flex;gap:2rem;flex-wrap:wrap"><a href="/offres#diagnostic">Commencer par le diagnostic offert →</a><a href="/cas-clients">Études de cas et témoignages →</a></p>
+  <p class="q-note">Si l'une de ces questions revient à chaque réunion, c'est un bon point de départ.</p>
+</section>
+'''
+
+HOME_OFFRES = '''<section id="parcours" aria-labelledby="ho-title">
+  <h2 id="ho-title">Trois étapes, toujours dans le même ordre</h2>
+  <div class="steps3">
+    <div class="st3"><span class="st3-n">1</span><p class="st3-t">Le diagnostic</p><p class="st3-d">Partir d'une question concrète et regarder si vos données permettent d'y répondre. Vous recevez une réponse claire, ou la liste précise de ce qui empêche de répondre.</p><div class="st3-offers"><a href="/offres#diagnostic">Diagnostic offert</a></div></div>
+    <div class="st3"><span class="st3-n">2</span><p class="st3-t">La remise à niveau, si vos données en ont besoin</p><p class="st3-d">Collecte, consentement, server-side : ce qui fausse vos chiffres est corrigé. Si tout est en ordre, on passe directement à la suite.</p><div class="st3-offers"><a href="/offres#fiabiliser">01 · Fiabiliser</a></div></div>
+    <div class="st3"><span class="st3-n">3</span><p class="st3-t">La création de valeur</p><p class="st3-d">Analyses, optimisations, réponses en langage courant sur vos données : vos chiffres deviennent des actions, suivies avec vous chaque mois.</p><div class="st3-offers"><a href="/offres#comprendre">02 · Comprendre</a><a href="/offres#anticiper">03 · Optimiser</a><a href="/offres#agents">04 · Agents IA</a><a href="/offres#accompagnement">05 · Suivre</a></div></div>
+  </div>
+  <p class="more" style="display:flex;gap:2rem;flex-wrap:wrap"><a href="/offres">Voir les offres et ce que vous recevez →</a><a href="/cas-clients">Études de cas et témoignages →</a></p>
+</section>
+'''
+
+HOME_FIABLE = '''<section id="fiabilite" aria-labelledby="fi-title">
+  <h2 id="fi-title">Une réponse rapide ne sert à rien si elle est fausse</h2>
+  <p class="fi-text">Une IA branchée sur vos données répond toujours, même quand le chiffre est faux. Le travail commence donc par ce qu'il y a dessous : la collecte, les définitions et les contrôles. Vous savez d'où vient chaque chiffre, et quand il ne faut pas s'y fier.</p>
+  <p class="more"><a href="/offres#agents">Voir l'offre Agents IA →</a></p>
 </section>
 '''
 
@@ -160,7 +177,7 @@ offres = offres.replace('<div class="offre-ideal">Idéal pour : entreprises en c
 offres = offres.replace('\n  <h2 id="offres-title">Trois étapes pour reprendre la main</h2>\n', '<h2 id="offres-title" class="sr-only">Les offres</h2>\n')
 
 OFFRES_NAV = '''<div class="offres-nav" role="navigation" aria-label="Sommaire des offres">
-  <a href="#diagnostic"><span>0</span> Diagnostic offert</a>
+  <a href="#diagnostic">Diagnostic offert</a>
   <a href="#fiabiliser"><span>01</span> Fiabiliser</a>
   <a href="#comprendre"><span>02</span> Comprendre</a>
   <a href="#anticiper"><span>03</span> Optimiser</a>
@@ -174,16 +191,16 @@ page('index.html',
      'Metricmind, cabinet data marketing : consultant analytics, GA4, server-side, CRO',
      'Cabinet data marketing, une méthode éprouvée du cadrage au suivi : audit GA4, Adobe et Piano, tracking server-side, tableaux de bord, CRO et agents IA. Missions ponctuelles ou accompagnement. Diagnostic offert.',
      '/',
-     S('hero') + '\n' + S('references') + '\n' + S('pourqui') + '\n' + HOME_OFFRES + '\n' + S('pourquoi') + '\n' +
-     cta_band('Qu’est-ce qui dort <em>dans vos données ?</em>', '30 minutes pour les repérer ensemble, sans engagement. Avec une réponse franche sur ce qui peut être fait.', 'home_cta'),
+     S('hero') + '\n' + S('references') + '\n' + HOME_QUESTIONS + '\n' + S('pourqui') + '\n' + HOME_OFFRES + '\n' + HOME_FIABLE + '\n' + S('pourquoi') + '\n' +
+     cta_band('Quelle question aimeriez-vous <em>trancher ?</em>', 'Dites ce que vous cherchez à savoir. Metricmind vous dit si vos données peuvent y répondre, et par où commencer.', 'home_cta', 'Parler de votre question →'),
      extra_head=JSONLD)
 
 page('offres.html',
      'Offres : diagnostic, fiabiliser, comprendre, optimiser, agents IA, suivre | Metricmind',
-     'Un diagnostic offert, puis cinq offres : fiabiliser la mesure, comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA, suivre avec un référent data. Avec les livrables de chaque offre.',
+     'Trois étapes, cinq offres : le diagnostic offert, la remise à niveau si besoin (fiabiliser la mesure), puis la création de valeur : comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA, suivre avec un référent data. Avec les livrables de chaque offre.',
      '/offres',
      page_head('', 'Ce que Metricmind fait, et ce que vous recevez',
-               "Un diagnostic pour commencer, puis cinq offres, à choisir selon vos besoins. Pour chacune : ce que vous recevez.") +
+               "Pour chaque offre : le problème qu'elle règle, ce que vous recevez et, quand il est fixe, son prix de départ.") +
      OFFRES_NAV +
      '\n' + offres + '\n' + S('deroule') + '\n' + S('roles') + '\n' + FAQ_HTML + '\n' +
      cta_band('Vous ne savez pas par où <em>commencer ?</em>', 'Commencez par le diagnostic offert : en 30 minutes, on sait ce qui mérite votre attention.', 'offres_cta'),

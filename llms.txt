@@ -4,7 +4,7 @@
 
 ## Offres
 
-Promesse : « Ne laissez pas dormir vos données. » Un diagnostic offert pour commencer, puis cinq offres, engagées seulement si besoin. Missions à partir de 1 500 € HT. Aucun outil à vendre : tout se construit sur la stack du client.
+Promesse : « Ne laissez pas dormir vos données. » Des réponses fiables dans vos données, pour avancer sereinement. Trois étapes, toujours dans le même ordre : le diagnostic (offert), la remise à niveau si les données en ont besoin (Fiabiliser), puis la création de valeur (Comprendre, Optimiser, Agents IA, Suivre). Missions à partir de 1 500 € HT. Aucun outil à vendre : tout se construit sur la stack du client.
 
 0. Diagnostic offert (sur demande, 4 par mois) : analyse du site sans accès aux comptes, 3 points à vérifier en priorité, restitution de 30 minutes en visio. Non inclus : chiffrage des pertes et corrections, qui relèvent de l'audit.
 1. Fiabiliser : audit de la mesure du clic à la vente, correction de la collecte et du bandeau cookies (Consent Mode v2), server-side avec Addingwell si utile. Livrables : rapport d'audit avec pertes localisées et impact sur les décisions, plan de corrections priorisé, corrections faites ou pilotées, recette.
