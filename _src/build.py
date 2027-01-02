@@ -136,15 +136,15 @@ HOME_QUESTIONS = '''<section id="questions" aria-labelledby="q-title">
     <p class="q">Pourquoi nos outils n'affichent-ils pas le même chiffre ?</p>
     <p class="q">Sur quoi concentrer nos efforts le mois prochain ?</p>
   </div>
-  <p class="q-note">Si l'une de ces questions revient à chaque réunion, c'est un bon point de départ.</p>
+  <p class="q-note">Si l'une de ces questions revient à chaque réunion, la première chose à vérifier, c'est que vos chiffres permettent vraiment d'y répondre.</p>
 </section>
 '''
 
 HOME_OFFRES = '''<section id="parcours" aria-labelledby="ho-title">
   <h2 id="ho-title">Trois étapes, toujours dans le même ordre</h2>
   <div class="steps3">
-    <div class="st3"><span class="st3-n">1</span><p class="st3-t">Le diagnostic</p><p class="st3-d">Partir d'une question concrète et regarder si vos données permettent d'y répondre. Vous recevez une réponse claire, ou la liste précise de ce qui empêche de répondre.</p><div class="st3-offers"><a href="/offres#diagnostic">Diagnostic offert</a></div></div>
-    <div class="st3"><span class="st3-n">2</span><p class="st3-t">La remise à niveau, si vos données en ont besoin</p><p class="st3-d">Collecte, consentement, server-side : ce qui fausse vos chiffres est corrigé. Si tout est en ordre, on passe directement à la suite.</p><div class="st3-offers"><a href="/offres#fiabiliser">01 · Fiabiliser</a></div></div>
+    <div class="st3"><span class="st3-n">1</span><p class="st3-t">Le diagnostic offert</p><p class="st3-d">Un premier regard sur votre site, avant tout accès à vos comptes : les outils présents, le comportement du bandeau cookies, les signes d'une mesure incomplète. 30 minutes de restitution, avec un avis franc sur la suite.</p><div class="st3-offers"><a href="/offres#diagnostic">Diagnostic offert</a></div></div>
+    <div class="st3"><span class="st3-n">2</span><p class="st3-t">L'audit et la remise à niveau, si vos données en ont besoin</p><p class="st3-d">Avec vos accès, l'audit vérifie la collecte de bout en bout et localise ce qui fausse vos chiffres. Les corrections suivent : collecte, consentement, server-side. Si tout est en ordre, on passe directement à la suite.</p><div class="st3-offers"><a href="/offres#fiabiliser">01 · Fiabiliser</a></div></div>
     <div class="st3"><span class="st3-n">3</span><p class="st3-t">La création de valeur</p><p class="st3-d">Analyses, optimisations, réponses en langage courant sur vos données : vos chiffres deviennent des actions, suivies avec vous chaque mois.</p><div class="st3-offers"><a href="/offres#comprendre">02 · Comprendre</a><a href="/offres#anticiper">03 · Optimiser</a><a href="/offres#agents">04 · Agents IA</a><a href="/offres#accompagnement">05 · Suivre</a></div></div>
   </div>
   <p class="more" style="display:flex;gap:2rem;flex-wrap:wrap"><a href="/offres">Voir les offres et ce que vous recevez →</a><a href="/cas-clients">Études de cas et témoignages →</a></p>
@@ -197,7 +197,7 @@ page('index.html',
 
 page('offres.html',
      'Offres : diagnostic, fiabiliser, comprendre, optimiser, agents IA, suivre | Metricmind',
-     'Trois étapes, cinq offres : le diagnostic offert, la remise à niveau si besoin (fiabiliser la mesure), puis la création de valeur : comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA, suivre avec un référent data. Avec les livrables de chaque offre.',
+     'Trois étapes, cinq offres : le diagnostic offert du site, l\'audit et la remise à niveau si besoin (fiabiliser la mesure), puis la création de valeur : comprendre avec des tableaux de bord, optimiser le parcours (CRO), agents IA, suivre avec un référent data. Avec les livrables de chaque offre.',
      '/offres',
      page_head('', 'Ce que Metricmind fait, et ce que vous recevez',
                "Pour chaque offre : le problème qu'elle règle, ce que vous recevez et, quand il est fixe, son prix de départ.") +
